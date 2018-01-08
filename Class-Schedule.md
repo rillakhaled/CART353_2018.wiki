@@ -1,0 +1,91 @@
+This is a tentative plan for what we will do over the next 13 weeks. Keep checking back here for an up-to-date plan.
+
+### Session 1: 9th January
+    
+* Introduction
+* Exercise: Pseudo code challenge
+* GitHub (+ establish naming practice for handing in assignments)
+* Exercise: Make a start on [[50 Ideas]] assignment.
+
+### Session 2: 16th January
+* **Deadline: [[50 Ideas]]**
+* [Special topic: Using libraries]
+  * [Chapter 15: Images, *Learning Processing*](http://0-www.sciencedirect.com.mercury.concordia.ca/science/article/pii/B9780123944436500159)
+* Exercise: [[Concept narrowing & clarification]]
+* Heads up about upcoming [[Image Processing]] and [[Research Evidence & UML Diagram]] assignments
+
+### Session 3: 23rd January
+* **Deadline: [[Image Processing]]**
+* [Theory topic: Advanced OO]
+* [Special topic: Unified Modelling Language]
+* Technical topic: Video manipulation
+  * [Chapter 16: Video, *Learning Processing*](http://0-www.sciencedirect.com.mercury.concordia.ca/science/article/pii/B9780123944436500160)
+* Exercise: working on [[Research Evidence & UML Diagram]]
+
+### Session 4: 30th January
+* **Deadline: [[Research Evidence & UML diagram]]**
+* Research evidence individual presentations
+* *No special topic*
+* Technical topic: Modelling randomness
+ * [Introduction, *Nature of Code*](http://natureofcode.com/book/introduction/)
+
+### Session 5: 6th February
+* **Deadline: [[Rando Video]]**
+* Special topic: Research creation
+* [Theory topic: Java and passing by value]
+* Technical topic: Vectors
+ * [Chapter 1: Vectors, *Nature of Code*](http://natureofcode.com/book/chapter-1-vectors/)
+
+### Session 6: 13th February
+* Special topic: Agile software development
+* Additional topic: JSON
+* Technical topic: Forces
+ * [Chapter 2: Forces, *Nature of Code*](http://natureofcode.com/book/chapter-2-forces/)
+* Exercise: Make a start on [[Forces]] assignment.
+
+### 19th – 25th FEBRUARY: READING WEEK
+
+### Session 7: 27th February
+* **Deadline: Forces exercise**
+* Special topic: Unit testing and debugging
+* Technical topic: Oscillation
+ * [Chapter 3: Oscillation, *Nature of Code*](http://natureofcode.com/book/chapter-3-oscillation/)
+* Heads up about upcoming [[Initial Prototype]] assignment
+* Exercise: [[Developing an artist's statement]]
+
+### Session 8: 6th March
+* **Deadline: [[Initial Prototype]] + presentation + artist's statement**
+* *No special topic*
+* *No technical topic*
+* Initial prototype individual presentations
+
+### Session 9: 13th March
+* Special topic: Software design patterns
+* Special topic: Unit testing and debugging
+* Technical topic: Particle systems
+ * [Chapter 4: Particle Systems, *Nature of Code*](http://natureofcode.com/book/chapter-4-particle-systems/)
+* Brainstorming: [[What can we use particle systems for?]]
+* Heads up about upcoming [[Particle Everywhere]] assignment.
+
+### Session 10: 20th March
+* **Deadline: [[Particles Everywhere]]**
+* Special topic: Alternative programming paradigms
+* Additional topic: p5.js
+* Technical topic: Genetic Algorithms
+ * [Chapter 9: The Evolution of Code, *Nature of Code*](http://natureofcode.com/book/chapter-9-the-evolution-of-code/)
+
+### Session 11: 27th March
+* Special topic: Open source development and licensing
+* Technical topic: Neural networks
+ * [Chapter 10: Neural Networks, *Nature of Code*](http://natureofcode.com/book/chapter-10-neural-networks/)
+
+### Session 12: 3rd April
+* *No special topic*
+* *No technical topic*
+* Studio time
+
+### Session 13: 10th April
+* **Deadline: [[Final Prototype]] + presentation + artist's statement**
+* *No special topic*
+* *No technical topic*
+* Final prototype presentations
