@@ -2,7 +2,7 @@
 
 [[Image Processing]]  
 [[Rando Video]]  
-[[Forces]]  
+[[Forceful]]  
 [[Particles Everywhere]]  
 
 ### Assignment grading rubric
