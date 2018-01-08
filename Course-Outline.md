@@ -84,8 +84,8 @@ Programming frequently involves a lot of code reuse. Whenever you reuse or build
 
 For further information, please consult: 
 
-* [the library’s page on how to appropriately cite work] (http://library.concordia.ca/help/howto/annotatedbibliog.php)
-* [the university’s plagiarism policy] (http://www.concordia.ca/students/academic-integrity/plagiarism.html)
+* [the library’s page on how to appropriately cite work](http://library.concordia.ca/help/howto/annotatedbibliog.php)
+* [the university’s plagiarism policy](http://www.concordia.ca/students/academic-integrity/plagiarism.html)
 
 
 ### Assessment weights and dates
