@@ -14,7 +14,7 @@ Examples:
 * A endless runner game that teaches language skills that requires typing to build platforms.
 * Visualisations of conversations that take place in a stairwell.
 
-I will be looking for sufficiently distinct concepts in keeping with the brief. This assignment is worth 5% of your final grade. 
+I will be looking for sufficiently distinct concepts in keeping with the brief. This assignment is worth 3% of your final grade. 
 
 
 
