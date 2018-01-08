@@ -99,7 +99,7 @@ For further information, please consult:
 | [[Forces]] | 27.02 | 3% |
 | [[Particles Everywhere]] | 21.03 | 3% |
 | **Project** | | |
-| [[Concept: 50 Ideas]] | 16.01 | 3% |
+| [[Concepts: 50 Ideas]] | 16.01 | 3% |
 | [[Research Evidence & UML Diagram]] | 30.01 | 10% |
 | [[Initial Prototype]] + presentation + artist's statement| 06.03 | 15% |
 | [[Final Prototype]] + presentation + artist's statement| 10.04 | 40% |
