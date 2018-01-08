@@ -94,12 +94,12 @@ For further information, please consult:
 | | Dates| Weight |
 | ------------- |-------------| -----:|
 |**Assignment**| | |
-|Image processing | 24.01 | 2.5% |
-| Random video | 07.02 | 2.5% |
-| Forces | 28.02 | 2.5% |
-| Particle systems | 21.03 | 2.5% |
+| Image processing | 23.01 | 3% |
+| Rando Video | 06.02 | 3% |
+| Forces | 27.02 | 3% |
+| Particles Everywhere | 21.03 | 3% |
 | **Project** | | |
-| Concept | 17.01 | 5% |
+| Concept | 16.01 | 3% |
 | Research evidence + UML diagram | 31.01 | 10% |
 | Prototype 1 + presentation + artist's statement| 07.03 | 15% |
 | Final prototype + presentation + artist's statement| 11.04 | 40% |
