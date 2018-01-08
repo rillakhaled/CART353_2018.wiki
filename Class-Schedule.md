@@ -34,7 +34,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 ### Session 5: 6th February
 * **Deadline: [[Rando Video]]**
 * Special topic: Research creation
-* [Theory topic: Java and passing by value]
+* Theory topic: Java and passing by value
 * Technical topic: Vectors
   * [Chapter 1: Vectors, *Nature of Code*](http://natureofcode.com/book/chapter-1-vectors/)
 
