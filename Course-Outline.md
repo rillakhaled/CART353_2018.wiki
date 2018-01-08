@@ -99,10 +99,10 @@ For further information, please consult:
 | Forces | 27.02 | 3% |
 | Particles Everywhere | 21.03 | 3% |
 | **Project** | | |
-| Concept | 16.01 | 3% |
-| Research evidence + UML diagram | 31.01 | 10% |
-| Prototype 1 + presentation + artist's statement| 07.03 | 15% |
-| Final prototype + presentation + artist's statement| 11.04 | 40% |
+| 50 Ideas | 16.01 | 3% |
+| Research evidence + UML diagram | 30.01 | 10% |
+| Initial prototype + presentation + artist's statement| 06.03 | 15% |
+| Final prototype + presentation + artist's statement| 10.04 | 40% |
 | **Participation** | Throughout | 20% |
 
 
