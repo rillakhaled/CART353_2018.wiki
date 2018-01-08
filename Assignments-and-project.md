@@ -22,7 +22,7 @@ All of the assignments are worth 3%. They will assessed according to the followi
   
 ## Project
 
-[[Concepts: 50 Ideas]]  
+[[50 Ideas]]  
 [[Research Evidence & UML Diagram]]  
 [[Initial Prototype]]  
 [[Final Prototype]]  
