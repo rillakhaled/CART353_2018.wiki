@@ -33,13 +33,13 @@ We will use a Graphical User Interface (GUI) called GitHub Desktop when we use G
 
 When we use Git we create *repositories* for our projects. They are basically just a folder full of our work, but Git keeps track of all the changes we make to it so that we can undo mistakes, look at the history of our work, develop a structured approach to our work, and collaborate more easily.
 
-In this course we will work out of a single repository (folder) called 'cart353' in which you will store all the exercises and assignments you do in separate folders.
+In this course we will work out of a single repository (folder) called 'CART353' in which you will store all the exercises and assignments you do in separate folders.
 
 1. Go to [github.com](http://www.github.com/)
 1. Log in if you need to
 1. Click on 'Start a project' at the top to go to the [Create a new repository](https://github.com/new) page
-1. Give it a sensible name for the course ('cart353' would be sensible). Note that Git repositories usually have names in lowercase.
-1. Add a description to the repository (something like "Rilla Khaled's repository for CART 353 in Winter 2017" would do, except for the name)
+1. Give it a sensible name for the course ('CART353' would be sensible). Note that Git repositories usually have names in lowercase or [CamelCase](https://en.wikipedia.org/wiki/Camel_case).
+1. Add a description to the repository (something like "Rilla Khaled's repository for CART 353 in Winter 2018" would do, except for the name)
 1. Make sure your repository is set to be *Public* as we will make our work openly in this class
 1. Check the "Initialize this repository with a README" box, we'll write in the README soon
 1. Click "Create repository"
@@ -51,7 +51,7 @@ Note that this repository currently lives in the "cloud" on github.com. It isn't
 
 In Git, when you make a local (on your own computer) version of a repository we call it *cloning*. We are going to *clone* our CART 353 repository from github.com to your computer so you can actually add files and do work.
 
-1. Go to your repository on github.com. It will be at the address "http://www.github.com/yourusername/yourrepositoryname". Or you can just got to [github.com](https://www.github.com/) and go to "Your repositories" at the lower right and click on the cart353 repository.
+1. Go to your repository on github.com. It will be at the address "http://www.github.com/yourusername/yourrepositoryname". Or you can just got to [github.com](https://www.github.com/) and go to "Your repositories" at the lower right and click on the CART353 repository.
 1. Click on the green "Clone or download" button and select "Open in desktop". This will:
  1. Download all the files in the repository to your computer
  1. Open GitHub Desktop if it isn't already Open
@@ -76,7 +76,7 @@ One way around having to clone your repository every time you start work would b
 
 The basic idea behind using Git (via GitHub and GitHub Desktop) is to keep track of your work as you do it. The simplest workflow involved is something like this:
 
-1. You *change* your project. By change, I mean a block like an hour's work, say, reaching some sort of defined goal perhaps. For example, perhaps you introduce a new method to a Mover class.
+1. You *change* your project. By change, I mean a block, which might be a time block - e.g. an hour of work - or a conceptual block, like introducing a new method to a Mover class.
 1. You *commit* these changes to the *local* repository on your computer, with a description like "Added addForces method". This stores this newest version of the project in the repository.
 1. At some point (either right away or after more *commits*) you *sync* (or *push*) these changes to the *remote* repository on github.com. This makes sure your newest version is also safe in the "cloud" (and can be seen by your collaborators if you have them).
 
@@ -90,7 +90,7 @@ When you made your repository on github.com a file called `README.md` was create
 
 Let's edit that file...
 
-1. Find the folder on your computer where your CART 353 repository is. This will be wherever you saved it when you *cloned* it from github.com. ***Do not confuse this with the cart353Hub!***
+1. Find the folder on your computer where your CART 353 repository is. This will be wherever you saved it when you *cloned* it from github.com. ***Do not confuse this with the CART353_2018 repo!***
 1. Open the text editor Atom (or another text editor of your choice).
 1. In Atom, open your CART 353 repository *folder*. This will let you work with all the files in the folder by using the file listing on the left side of the Atom window.
 1. Select the `README.md` file in Atom. This is probably the only file in the folder, though you can probably also see a "secret" directory called `.git/` as well.
