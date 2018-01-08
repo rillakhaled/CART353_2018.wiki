@@ -27,7 +27,7 @@ This assignment is due on January the 17th by 8:30am.
 1. On this page in the "Submissions" section below, following the format indicated, add
   * Your name
   * A link to your exercise folder in your `cart353` repository on github.com (navigate to the folder on github.com and copy the URL from the location bar in your browser)
-1. Check to make sure your links work and that everything that should be there is there.
+2. Check to make sure your links work and that everything that should be there is there.
 
 ## Submissions
 
