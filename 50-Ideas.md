@@ -10,9 +10,9 @@ Each of these ideas should describe a potential creative computational concept, 
 
 Examples:
 
-* A dynamic desktop rendering application that procedurally generates new desktops daily based on the weather forecast.
-* An audio experience that explores the feeling of depression through a soundscape.
+* A dynamic desktop rendering app that procedurally generates new desktops daily based on imagery found near GPS coordinates of your recent photos.
 * A endless runner game that teaches language skills that requires typing to build platforms.
+* Visualisations of conversations that take place in a stairwell.
 
 I will be looking for sufficiently distinct concepts in keeping with the brief. This assignment is worth 5% of your final grade. 
 
@@ -20,7 +20,7 @@ I will be looking for sufficiently distinct concepts in keeping with the brief. 
 
 ### Due date
 
-This assignment is due on January the 17th by 8:30am.
+This assignment is due on January the 16th by 8:30am.
 
 ### How to submit
 
