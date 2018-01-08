@@ -27,20 +27,22 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 * Research evidence individual presentations
 * *No special topic*
 * Technical topic: Modelling randomness
- * [Introduction, *Nature of Code*](http://natureofcode.com/book/introduction/)
+  * [Introduction, *Nature of Code*](http://natureofcode.com/book/introduction/)
+* Heads up about upcoming [[Rando Video]] assignment.
+
 
 ### Session 5: 6th February
 * **Deadline: [[Rando Video]]**
 * Special topic: Research creation
 * [Theory topic: Java and passing by value]
 * Technical topic: Vectors
- * [Chapter 1: Vectors, *Nature of Code*](http://natureofcode.com/book/chapter-1-vectors/)
+  * [Chapter 1: Vectors, *Nature of Code*](http://natureofcode.com/book/chapter-1-vectors/)
 
 ### Session 6: 13th February
 * Special topic: Agile software development
 * Additional topic: JSON
 * Technical topic: Forces
- * [Chapter 2: Forces, *Nature of Code*](http://natureofcode.com/book/chapter-2-forces/)
+  * [Chapter 2: Forces, *Nature of Code*](http://natureofcode.com/book/chapter-2-forces/)
 * Exercise: Make a start on [[Forces]] assignment.
 
 ### 19th – 25th FEBRUARY: READING WEEK
@@ -49,7 +51,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 * **Deadline: Forces exercise**
 * Special topic: Unit testing and debugging
 * Technical topic: Oscillation
- * [Chapter 3: Oscillation, *Nature of Code*](http://natureofcode.com/book/chapter-3-oscillation/)
+  * [Chapter 3: Oscillation, *Nature of Code*](http://natureofcode.com/book/chapter-3-oscillation/)
 * Heads up about upcoming [[Initial Prototype]] assignment
 * Exercise: [[Developing an artist's statement]]
 
@@ -63,21 +65,21 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 * Special topic: Software design patterns
 * Special topic: Unit testing and debugging
 * Technical topic: Particle systems
- * [Chapter 4: Particle Systems, *Nature of Code*](http://natureofcode.com/book/chapter-4-particle-systems/)
+  * [Chapter 4: Particle Systems, *Nature of Code*](http://natureofcode.com/book/chapter-4-particle-systems/)
 * Brainstorming: [[What can we use particle systems for?]]
-* Heads up about upcoming [[Particle Everywhere]] assignment.
+* Heads up about upcoming [[Particles Everywhere]] assignment.
 
 ### Session 10: 20th March
 * **Deadline: [[Particles Everywhere]]**
 * Special topic: Alternative programming paradigms
 * Additional topic: p5.js
 * Technical topic: Genetic Algorithms
- * [Chapter 9: The Evolution of Code, *Nature of Code*](http://natureofcode.com/book/chapter-9-the-evolution-of-code/)
+  * [Chapter 9: The Evolution of Code, *Nature of Code*](http://natureofcode.com/book/chapter-9-the-evolution-of-code/)
 
 ### Session 11: 27th March
 * Special topic: Open source development and licensing
 * Technical topic: Neural networks
- * [Chapter 10: Neural Networks, *Nature of Code*](http://natureofcode.com/book/chapter-10-neural-networks/)
+  * [Chapter 10: Neural Networks, *Nature of Code*](http://natureofcode.com/book/chapter-10-neural-networks/)
 
 ### Session 12: 3rd April
 * *No special topic*
