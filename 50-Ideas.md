@@ -32,4 +32,4 @@ This assignment is due on January the 16th by 8:30am.
 ## Submissions
 
 ### Sample Sampleson
-* Repository: https://github.com/rillakhaled/CART3532018/blob/master/SampleProject/Sample50Ideas/
+* Repository: https://github.com/rillakhaled/CART353_2018/blob/master/SampleProject/Sample50Ideas/
