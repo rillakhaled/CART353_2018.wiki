@@ -66,7 +66,7 @@ In a typical week, class sessions will consist of the following:
 
 ### Facilities and costs
 
-Throughout the semester, you will find the Computation Lab (EV 7.760) - run by Sabine Rosenberg (clab.concordia@gmail.com) - to be an invaluable resource.
+Throughout the semester, you will find the [Computation Lab](http://clab.concordia.ca/) (EV 7.760) - run by Sabine Rosenberg (clab.concordia@gmail.com) - to be an invaluable resource.
 
 
 DCART has three other labs that you may choose to use. These are:
