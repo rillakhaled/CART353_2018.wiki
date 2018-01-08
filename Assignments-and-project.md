@@ -15,7 +15,7 @@ All of the assignments are worth 3%. They will assessed according to the followi
 * Concept (creative, thoughtful)
 
 3% = Excellent  
-2% = Good 
+2% = Good  
 1% = Basic  
 0% = Didn't do it  
 
