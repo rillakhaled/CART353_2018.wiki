@@ -75,7 +75,7 @@ DCART has three other labs that you may choose to use. These are:
 * EV 7.765 - Visual Communication Lab 
 * EV 6.732 - Documentation Lab 
 
-Note that in order to use any of these labs or the equipment associated with them, you need to have paid your annual fee of $50. Payment is accepted online through the [Concordia Bookstore website] (https://stores.concordia.ca/usage-of-consumable-materials-at-d-cart-labs-and-equipment-borrowing-privileges-from-cda-197b1b.html). See the handout on the Moodle for more information.
+Note that in order to use any of these labs or the equipment associated with them, you need to have paid your annual fee of $50. Payment is accepted online through the [Concordia Bookstore website](https://stores.concordia.ca/usage-of-consumable-materials-at-d-cart-labs-and-equipment-borrowing-privileges-from-cda-197b1b.html).
 
 
 ### Academic Integrity 
