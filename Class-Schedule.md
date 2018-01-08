@@ -4,7 +4,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
     
 * Introduction
 * Exercise: Pseudo code challenge
-* GitHub (+ establish naming practice for handing in assignments)
+* GitHub (and walking through how to hand in an assignment)
 * Exercise: Make a start on [[50 Ideas]] assignment.
 
 ### Session 2: 16th January
