@@ -43,12 +43,12 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 * Additional topic: JSON
 * Technical topic: Forces
   * [Chapter 2: Forces, *Nature of Code*](http://natureofcode.com/book/chapter-2-forces/)
-* Exercise: Make a start on [[Forces]] assignment.
+* Exercise: Make a start on [[Forceful]] assignment.
 
 ### 19th – 25th FEBRUARY: READING WEEK
 
 ### Session 7: 27th February
-* **Deadline: Forces exercise**
+* **Deadline: [[Forceful]]**
 * Special topic: Unit testing and debugging
 * Technical topic: Oscillation
   * [Chapter 3: Oscillation, *Nature of Code*](http://natureofcode.com/book/chapter-3-oscillation/)
