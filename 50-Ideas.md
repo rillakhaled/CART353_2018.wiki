@@ -12,7 +12,7 @@ Examples:
 
 * A dynamic desktop rendering app that procedurally generates new desktops daily based on imagery found near GPS coordinates of your recent photos.
 * A endless runner game that teaches language skills that requires typing to build platforms.
-* Visualisations of conversations that take place in a stairwell.
+* Visualisations of conversations that take place in a stairwell that rely on distortions of speech-to-text.
 
 I will be looking for sufficiently distinct concepts in keeping with the brief. This assignment is worth 3% of your final grade. 
 
