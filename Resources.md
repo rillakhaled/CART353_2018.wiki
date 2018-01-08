@@ -1,7 +1,7 @@
 # Processing
 
 ## The Processing reference: http://www.processing.org/reference
-This will be our bible.
+Practically speaking, this is our holy book.
 
 ## Git 
 
