@@ -4,6 +4,9 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
     
 * Introduction
 * Exercise: Pseudo code challenge
+  * Separate black and white squares into different classes.
+  * Give each class its own behaviour.
+  * Time permitting, switch the interaction to be keyboard-controlled.
 * GitHub (and walking through how to hand in an assignment)
 * Exercise: Make a start on [[50 Ideas]] assignment.
 
