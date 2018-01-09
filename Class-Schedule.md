@@ -3,7 +3,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 ### Session 1: 9th January
     
 * Introduction
-* Exercise: Pseudo code challenge
+* Exercise: Code challenge
   * Separate black and white squares into different classes.
   * Give each class its own behaviour.
   * Time permitting, switch the interaction to be keyboard-controlled.
