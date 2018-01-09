@@ -33,3 +33,7 @@ This assignment is due on January the 16th by 8:30am.
 
 ### Sample Sampleson
 * Repository: https://github.com/rillakhaled/CART353_2018/blob/master/SampleProject/Sample50Ideas/
+
+### Simon-Albert Boudreault
+* [Repository](https://github.com/saboudreault/CART353)
+
