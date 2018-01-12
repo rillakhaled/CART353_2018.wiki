@@ -35,5 +35,3 @@
   * Ebrahim
   * Codrin
   * Robin
-
-## 27.03: Open source development and licensing
