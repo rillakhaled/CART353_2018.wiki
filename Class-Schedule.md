@@ -14,7 +14,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 * **Deadline: [[50 Ideas]]**
 * Special topic: Using libraries
   * [Chapter 15: Images, *Learning Processing*](http://0-www.sciencedirect.com.mercury.concordia.ca/science/article/pii/B9780123944436500159)
-* Exercise: [[Concept narrowing & clarification]]
+* Exercise: [[Concept narrowing and clarification]]
 * Heads up about upcoming [[Image Processing]] and [[Research Evidence & UML Diagram]] assignments
 
 ### Session 3: 23rd January
