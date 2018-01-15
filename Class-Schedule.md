@@ -24,7 +24,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 * Special topic: Unified Modelling Language
 * Technical topic: Video manipulation
   * [Chapter 16: Video, *Learning Processing*](http://0-www.sciencedirect.com.mercury.concordia.ca/science/article/pii/B9780123944436500160)
-* Exercise: working on [[Research Evidence & UML Diagram]]
+* Exercise: working on [[Research Evidence and UML Diagram]]
 
 ### Session 4: 30th January
 * **Deadline: [[Research Evidence and UML diagram]]**
