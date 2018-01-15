@@ -27,7 +27,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 * Exercise: working on [[Research Evidence & UML Diagram]]
 
 ### Session 4: 30th January
-* **Deadline: [[Research Evidence & UML diagram]]**
+* **Deadline: [[Research Evidence and UML diagram]]**
 * Research evidence individual presentations
 * *No special topic*
 * Technical topic: Modelling randomness
