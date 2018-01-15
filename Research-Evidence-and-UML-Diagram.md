@@ -16,7 +16,7 @@ For this assignment, you are to research this concept to better understand what 
 
 This assignment is due on January the 30th by 8:30am.
 
-## How to submit
+### How to submit
 
 1. On this page in the "Submissions" section below, by or before the due date following the format indicated, add
     * Your name
