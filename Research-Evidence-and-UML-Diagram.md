@@ -1,0 +1,30 @@
+### The Task
+
+By now you should have settled on one concept. It may be one of the 50 you detailed in your assignment, or it may be a merging of several concepts, or it may be based on something else entirely.
+The important thing is: **you have one concept**. 
+
+For this assignment, you are to research this concept to better understand what exactly it is, what has already been done, and how you might bring it to life computationally. Prepare a presentation of max. 5 minutes to share with the class where you outline: 
+
+* what your concept is
+* what your research sources and inspirations are (have clear citations as your classmates may want to follow them up)
+* similar work by other artists
+* your project scope — how you will keep it to a manageable size
+* your current best guess as how to computationally model components of the concept based on your research
+* a UML class diagram explaining your current plan for how you will build your project
+
+### Due date
+
+This assignment is due on January the 30th by 8:30am.
+
+## How to submit
+
+1. On this page in the "Submissions" section below, by or before the due date following the format indicated, add
+    * Your name
+    * A link to a folder in your cart353 repository on github.com titled “ResearchEvidence”, which should contain your presentation materials (any format you like) as well as your UML class diagram (PDF).
+1. Be ready to give your presentation when your name is called. All presentations will be run from the desktop computer.
+
+## Submissions
+
+### Sample Sampleson
+
+* Repository: https://github.com/rillakhaled/CART353_2018/tree/master/SampleProject/ResearchEvidence
