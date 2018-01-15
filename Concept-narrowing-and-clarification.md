@@ -1,10 +1,10 @@
-#Step One
+# Step One
 
 From your list of 50 concepts, pick three. For each of your chosen concepts, write three clear sentences that will communicate the jist of the idea to someone else. 
 
 Time: **5 minutes**.
 
-#Step Two
+# Step Two
 
 In groups of 3 - 4, present your 3 chosen concepts ideas to everyone else. 
 
