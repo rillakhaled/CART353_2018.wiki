@@ -1,0 +1,27 @@
+### The Task
+
+Drawing on techniques presented in Chapter 15 of Learning Processing, create a program that meets the following requirements:
+
+* Involves interactivity (mouse or keyboard)
+* Involves classes
+* Lets the user remix two images into a new image 
+* Features three or more distinct approaches/techniques to remixing that DO NOT involve Processing's "filter" method
+* Lets the user save the remixed image as a new file into the sketch’s folder (see https://processing.org/reference/save_.html ).
+
+### Due date
+
+This assignment is due on January the 23rd at 8:30am.
+
+###How to submit
+
+On this page in the "Submissions" section below, by or before the due date following the format indicated, add
+
+1. Your name
+1. A link to a folder in your cart353 repository on github.com titled “ImageProcessing”, which should contain all of your code as well as two “base" image files.
+1. Check to make sure your links work and that everything that should be there is there.
+
+## Submissions
+
+### Sample Sampleson
+
+Repository: https://github.com/rillakhaled/cart353Hub/tree/master/SampleAssignments/ImageProcessing
