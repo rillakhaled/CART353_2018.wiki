@@ -12,7 +12,7 @@ Drawing on techniques presented in Chapter 15 of Learning Processing, create a p
 
 This assignment is due on January the 23rd at 8:30am.
 
-###How to submit
+### How to submit
 
 On this page in the "Submissions" section below, by or before the due date following the format indicated, add
 
@@ -24,4 +24,4 @@ On this page in the "Submissions" section below, by or before the due date follo
 
 ### Sample Sampleson
 
-Repository: https://github.com/rillakhaled/cart353Hub/tree/master/SampleAssignments/ImageProcessing
+Repository: https://github.com/rillakhaled/CART353_2018/tree/master/SampleAssignments/ImageProcessing
