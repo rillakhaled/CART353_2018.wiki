@@ -54,3 +54,6 @@ This assignment is due on January the 16th by 8:30am.
 
 ### Christopher Cenci
 * [Repository](https://github.com/Cencu/CART353/tree/master/50%20Ideas)
+
+### Cayla Leung
+* [Repository](https://github.com/c-yla/CART353)
