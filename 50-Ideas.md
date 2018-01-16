@@ -69,3 +69,6 @@ This assignment is due on January the 16th by 8:30am.
 
 ### Ali Egseem
 * [Repository](https://github.com/eliagseem/CART353/tree/master/Projects/50%20Ideas)
+
+### Loreanna Lastoria
+* [Repository](https://github.com/loreannalastoria/CART353)
