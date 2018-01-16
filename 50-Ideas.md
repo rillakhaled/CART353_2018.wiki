@@ -76,5 +76,5 @@ This assignment is due on January the 16th by 8:30am.
 ### Robin Psaila
 * [Repository](https://github.com/RPsaila/cart353/blob/master/RobinPsaila50ideas.pdf)
 
-###Celeste Pimm
+### Celeste Pimm
 * [Repository]https://github.com/CelAria/CART353/blob/master/50%20Ideas.pdf
