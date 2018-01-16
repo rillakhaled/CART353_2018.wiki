@@ -48,3 +48,6 @@ This assignment is due on January the 16th by 8:30am.
 
 ### Maedeh Sharifi
 * [Repository](https://github.com/MaedehSharifi/CART353)
+
+### Ana-Maria Arrese
+* [Repository](https://github.com/anamarrese/CART353/tree/master/Assignments)
