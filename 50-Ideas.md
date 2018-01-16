@@ -45,3 +45,6 @@ This assignment is due on January the 16th by 8:30am.
 
 ### Sebastian Beltran
 * [Repository](https://github.com/sfba96/CART_353/blob/master/Sebastian%2050%20Ideas.pdf)
+
+### Maedeh Sharifi
+* [Repository](https://github.com/MaedehSharifi/CART353)
