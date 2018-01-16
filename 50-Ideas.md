@@ -93,3 +93,6 @@ This assignment is due on January the 16th by 8:30am.
 
 ### Cody Gaudet
 * [Repository](https://github.com/Cody1616/CART353/blob/master/Ideas.pdf)
+
+### Marie-Eve Cousineau
+* [Repository](https://github.com/evoucou/CART353/blob/master/50ideas.pdf)
