@@ -63,3 +63,7 @@ This assignment is due on January the 16th by 8:30am.
 
 ### Masha Krotkykh
 * [Repository](https://github.com/masha-krotkykh/CART353/tree/master/exercises)
+
+### Codrin Tablan Negrei
+* [Repository](cart353/Exercises/50 ideas/50 ideas.md)
+
