@@ -42,3 +42,6 @@ This assignment is due on January the 16th by 8:30am.
 
 ### Jeremie Desmarais
 * [Repository](https://github.com/flajtamakapra/cart353/blob/master/50ideas/50ideas.pdf)
+
+### Sebastian Beltran
+* [Repository](https://github.com/sfba96/CART_353/blob/master/Sebastian%2050%20Ideas.pdf)
