@@ -72,3 +72,6 @@ This assignment is due on January the 16th by 8:30am.
 
 ### Loreanna Lastoria
 * [Repository](https://github.com/loreannalastoria/CART353)
+
+### Robin Psaila
+* [Repository](https://github.com/RPsaila/cart353/blob/master/RobinPsaila50ideas.pdf)
