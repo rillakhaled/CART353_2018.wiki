@@ -65,5 +65,5 @@ This assignment is due on January the 16th by 8:30am.
 * [Repository](https://github.com/masha-krotkykh/CART353/tree/master/exercises)
 
 ### Codrin Tablan Negrei
-* [Repository](cart353/Exercises/50 ideas/50 ideas.md)
+* [Repository](https://github.com/Kodrin/cart353/blob/master/Exercises/50%20ideas/50%20ideas.md)
 
