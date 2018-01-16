@@ -87,3 +87,6 @@ This assignment is due on January the 16th by 8:30am.
 
 ### Ebrahim Badawi (Ebby)
 * [Repository](https://github.com/badebi/CART353)
+
+### Matthew Halpenny
+* [Repository](https://github.com/mhalpenny/CART353/tree/master/50%20Ideas)
