@@ -39,3 +39,6 @@ This assignment is due on January the 16th by 8:30am.
 
 ### Matteo Mannarino
 * [Repository](https://github.com/matteomannarino/CART353)
+
+### Jeremie Desmarais
+* [Repository](https://github.com/flajtamakapra/cart353/blob/master/50ideas/50ideas.pdf)
