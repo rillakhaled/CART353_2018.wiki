@@ -67,3 +67,5 @@ This assignment is due on January the 16th by 8:30am.
 ### Codrin Tablan Negrei
 * [Repository](https://github.com/Kodrin/cart353/blob/master/Exercises/50%20ideas/50%20ideas.md)
 
+### Ali Egseem
+* [Repository](https://github.com/eliagseem/CART353/tree/master/Projects/50%20Ideas)
