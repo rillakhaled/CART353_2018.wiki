@@ -90,3 +90,6 @@ This assignment is due on January the 16th by 8:30am.
 
 ### Matthew Halpenny
 * [Repository](https://github.com/mhalpenny/CART353/tree/master/50%20Ideas)
+
+### Cody Gaudet
+* [Repository](https://github.com/Cody1616/CART353)
