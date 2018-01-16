@@ -57,3 +57,6 @@ This assignment is due on January the 16th by 8:30am.
 
 ### Cayla Leung
 * [Repository](https://github.com/c-yla/CART353)
+
+### Kyle Gapulan
+* [Repository](https://github.com/kgapula/cart353/blob/master/assignments/50ideas.rtf)
