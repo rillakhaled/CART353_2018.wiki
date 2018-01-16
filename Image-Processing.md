@@ -8,6 +8,8 @@ Drawing on techniques presented in Chapter 15 of Learning Processing, create a p
 * Features three or more distinct approaches/techniques to remixing that DO NOT involve Processing's "filter" method
 * Lets the user save the remixed image as a new file into the sketch’s folder (see https://processing.org/reference/save_.html ).
 
+NB: **You will need to start your own code from scratch.**
+
 ### Due date
 
 This assignment is due on January the 23rd at 8:30am.
