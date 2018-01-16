@@ -81,3 +81,6 @@ This assignment is due on January the 16th by 8:30am.
 
 ### Matthew Salaciak
 * [Repository](https://github.com/msalaciak/CART353/blob/master/Exercises/)
+
+### Ebrahim Badawi (Ebby)
+* [Repository](https://github.com/badebi/CART353)
