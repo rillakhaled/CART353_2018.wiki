@@ -23,7 +23,6 @@
   * Meagan
   * Jen
   * Kyle
-  * Ali
 
 ## 13.03: Software design patterns
   * Liane
