@@ -35,7 +35,7 @@ This assignment is due on January the 16th by 8:30am.
 * Repository: https://github.com/rillakhaled/CART353_2018/blob/master/SampleProject/Sample50Ideas/
 
 ### Simon-Albert Boudreault
-* [Repository](https://github.com/saboudreault/CART353)
+* [Repository](https://github.com/saboudreault/CART353/wiki/50-Ideas)
 
 ### Emmanuelle Forgues
 * [Repository](https://github.com/emmaforgues/CART353)
