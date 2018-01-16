@@ -37,6 +37,9 @@ This assignment is due on January the 16th by 8:30am.
 ### Simon-Albert Boudreault
 * [Repository](https://github.com/saboudreault/CART353)
 
+### Emmanuelle Forgues
+* [Repository](https://github.com/emmaforgues/CART353)
+
 ### Matteo Mannarino
 * [Repository](https://github.com/matteomannarino/CART353)
 
