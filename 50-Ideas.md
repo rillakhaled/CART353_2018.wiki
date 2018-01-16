@@ -78,3 +78,6 @@ This assignment is due on January the 16th by 8:30am.
 
 ### Celeste Pimm
 * [Repository](https://github.com/CelAria/CART353/blob/master/50%20Ideas.pdf)
+
+### Matthew Salaciak
+* [Repository](https://github.com/msalaciak/CART353/blob/master/Exercises/)
