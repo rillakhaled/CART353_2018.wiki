@@ -7,6 +7,7 @@
   * Jeremy
   * Simon-Albert
   * Emma
+  * Celeste
 
 ## 06.02: Research creation
   * Ana
