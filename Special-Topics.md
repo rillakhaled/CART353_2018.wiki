@@ -21,7 +21,6 @@
   * Sebastian
 
 ## 27.02: Unit testing and debugging
-  * Meagan
   * Jen
   * Kyle
 
