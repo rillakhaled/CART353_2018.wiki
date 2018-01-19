@@ -94,6 +94,9 @@ This assignment is due on January the 16th by 8:30am.
 ### Cody Gaudet
 * [Repository](https://github.com/Cody1616/CART353/blob/master/Ideas.pdf)
 
+### Jennifer Powroznyk
+* [Repository](https://github.com/jenpowroznyk/CART353/blob/master/Jennifer%2CPowroznyk_50Ideas.docx)
+
 ### Marie-Eve Cousineau
 * [Repository](https://github.com/evoucou/CART353/blob/master/50ideas.pdf)
  - NOTE : The ID number on the PDF is wrong. It should be 40064423
