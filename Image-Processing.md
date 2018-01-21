@@ -27,3 +27,7 @@ On this page in the "Submissions" section below, by or before the due date follo
 ### Sample Sampleson
 
 Repository: https://github.com/rillakhaled/CART353_2018/tree/master/SampleAssignments/ImageProcessing
+
+### Masha Krotkykh
+
+Repository: https://github.com/masha-krotkykh/CART353/tree/master/exercises/ImageProcessing
