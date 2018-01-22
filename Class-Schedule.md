@@ -12,7 +12,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 
 ### Session 2: 16th January
 * **Deadline: [[50 Ideas]]**
-* Special topic: Using libraries
+* Special topic: [Using libraries](https://docs.google.com/presentation/d/1-L1MYOjfCh8UFR9fF0pzeUeSnQK5Emh45TrBX9R_KyI/edit#slide=id.p)
 * Technical topic: Image Processing
   * [Chapter 15: Images, *Learning Processing*](http://0-www.sciencedirect.com.mercury.concordia.ca/science/article/pii/B9780123944436500159)
 * Exercise: [[Concept narrowing and clarification]]
