@@ -39,3 +39,6 @@ Repository: https://github.com/masha-krotkykh/CART353/tree/master/exercises/Imag
 ### Ana-Maria Arrese
 
 [Repository](https://github.com/anamarrese/CART353/tree/master/Assignments/ImageProcessing)
+
+### Celeste Pimm
+[Repository] (https://github.com/CelAria/CART353/tree/master/ImageProcessing)
