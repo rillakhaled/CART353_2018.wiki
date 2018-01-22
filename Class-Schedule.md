@@ -20,7 +20,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 
 ### Session 3: 23rd January
 * **Deadline: [[Image Processing]]**
-* Theory topic: Advanced OO
+* Theory topic: [Advanced OO](https://github.com/rillakhaled/CART353_2018/blob/master/S3/OO%20lecture.pdf)
 * Special topic: Unified Modelling Language
 * Technical topic: Video manipulation
   * [Chapter 16: Video, *Learning Processing*](http://0-www.sciencedirect.com.mercury.concordia.ca/science/article/pii/B9780123944436500160)
