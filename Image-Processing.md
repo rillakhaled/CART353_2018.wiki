@@ -35,3 +35,7 @@ Repository: https://github.com/masha-krotkykh/CART353/tree/master/exercises/Imag
 ### Simon-Albert Boudreault
 
 [Repository](https://github.com/saboudreault/CART353/tree/master/ImageProcessing)
+
+### Ana-Maria Arrese
+
+[Repository](https://github.com/anamarrese/CART353/tree/master/Assignments/ImageProcessing)
