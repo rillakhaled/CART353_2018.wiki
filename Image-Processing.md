@@ -41,4 +41,4 @@ Repository: https://github.com/masha-krotkykh/CART353/tree/master/exercises/Imag
 [Repository](https://github.com/anamarrese/CART353/tree/master/Assignments/ImageProcessing)
 
 ### Celeste Pimm
-[Repository] (https://github.com/CelAria/CART353/tree/master/ImageProcessing)
+[Repository](https://github.com/CelAria/CART353/tree/master/ImageProcessing)
