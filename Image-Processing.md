@@ -68,3 +68,6 @@ Repository: https://github.com/masha-krotkykh/CART353/tree/master/exercises/Imag
 
 ### Marie-Eve Cousineau
 [Repository](https://github.com/evoucou/CART353/tree/master/ImageProcessing)
+
+### Codrin Tablan Negrei
+[Repository](https://github.com/Kodrin/cart353/tree/master/Exercises/ImageProcessing)
