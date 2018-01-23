@@ -71,3 +71,6 @@ Repository: https://github.com/masha-krotkykh/CART353/tree/master/exercises/Imag
 
 ### Codrin Tablan Negrei
 [Repository](https://github.com/Kodrin/cart353/tree/master/Exercises/ImageProcessing)
+
+### Matteo Mannarino
+[Repository](https://github.com/matteomannarino/CART353/tree/master/ImageProcessing)
