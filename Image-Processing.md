@@ -86,3 +86,6 @@ Repository: https://github.com/masha-krotkykh/CART353/tree/master/exercises/Imag
 
 ### Robin Psaila
 [Repository](https://github.com/RPsaila/cart353/tree/master/ImageProcessing/bradveg)
+
+### Matthew Halpenny
+[Repository](https://github.com/mhalpenny/CART353/tree/master/Assignments/ImageProcessing/Matthew_Halpenny_Assignment1)
