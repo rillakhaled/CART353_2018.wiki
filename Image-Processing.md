@@ -50,3 +50,6 @@ Repository: https://github.com/masha-krotkykh/CART353/tree/master/exercises/Imag
 ### Maedeh Sharifi
 
 [Repository](https://github.com/MaedehSharifi/CART353/tree/master/ImageProcessing)
+
+### Christopher Cenci
+[Repository](https://github.com/Cencu/CART353/tree/master/ImageProcessing)
