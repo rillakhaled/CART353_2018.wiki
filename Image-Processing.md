@@ -63,4 +63,5 @@ Repository: https://github.com/masha-krotkykh/CART353/tree/master/exercises/Imag
 ### Kyle Gapulan
 [Repository](https://github.com/kgapula/cart353/tree/master/assignments/ImageProcessing)
 
-
+### Sebastian Beltran
+[Repository](https://github.com/sfba96/CART_353/tree/master/Image_Processing)
