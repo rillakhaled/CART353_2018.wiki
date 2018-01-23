@@ -77,3 +77,7 @@ Repository: https://github.com/masha-krotkykh/CART353/tree/master/exercises/Imag
 
 ### Michelle Samson
 [Repository](https://github.com/WonderPotato/CART353/tree/master/Assignments/ImageProcessing)
+
+### Loreanna Lastoria
+[Repository](https://github.com/loreannalastoria/CART353/tree/master/Image%20Processing)
+
