@@ -30,7 +30,7 @@ Repository: https://github.com/rillakhaled/CART353_2018/tree/master/SampleAssign
 
 ### Masha Krotkykh
 
-Repository: https://github.com/masha-krotkykh/CART353/tree/master/exercises/ImageProcessing
+[Repository](https://github.com/masha-krotkykh/CART353/tree/master/exercises/ImageProcessing)
 
 ### Simon-Albert Boudreault
 
