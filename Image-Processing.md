@@ -89,3 +89,6 @@ Repository: https://github.com/masha-krotkykh/CART353/tree/master/exercises/Imag
 
 ### Matthew Halpenny
 [Repository](https://github.com/mhalpenny/CART353/tree/master/Assignments/ImageProcessing/Matthew_Halpenny_Assignment1)
+
+### Ebrahim Badawi (Ebby)
+[Repository](https://github.com/badebi/CART353/tree/master/Image%20Processing/Image_Processing)
