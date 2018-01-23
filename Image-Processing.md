@@ -46,3 +46,7 @@ Repository: https://github.com/masha-krotkykh/CART353/tree/master/exercises/Imag
 ### Cayla Leung
 
 [Repository](https://github.com/c-yla/CART353/tree/master/ImageProcessing)
+
+### Maedeh Sharifi
+
+[Repository](https://github.com/MaedehSharifi/CART353/tree/master/ImageProcessing)
