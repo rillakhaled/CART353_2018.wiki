@@ -60,4 +60,7 @@ Repository: https://github.com/masha-krotkykh/CART353/tree/master/exercises/Imag
 ### Jennifer Powroznyk
 [Repository](https://github.com/jenpowroznyk/CART353/tree/master/ImageProcessing)
 
+### Kyle Gapulan
+[Repository](https://github.com/kgapula/cart353/tree/master/assignments/ImageProcessing)
+
 
