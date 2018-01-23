@@ -82,4 +82,4 @@ Repository: https://github.com/masha-krotkykh/CART353/tree/master/exercises/Imag
 [Repository](https://github.com/loreannalastoria/CART353/tree/master/Image%20Processing)
 
 ### Jeremie Desmarais
-[Repository] (https://github.com/flajtamakapra/cart353/tree/master/Assignment%202/Images_Noise/main)
+[Repository](https://github.com/flajtamakapra/cart353/tree/master/Assignment%202/Images_Noise/main)
