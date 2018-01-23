@@ -53,3 +53,6 @@ Repository: https://github.com/masha-krotkykh/CART353/tree/master/exercises/Imag
 
 ### Christopher Cenci
 [Repository](https://github.com/Cencu/CART353/tree/master/ImageProcessing)
+
+### Matthew Salaciak
+[Repository](https://github.com/msalaciak/CART353/tree/master/Assignments/Image_Processing)
