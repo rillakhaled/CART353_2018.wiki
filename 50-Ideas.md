@@ -100,3 +100,6 @@ This assignment is due on January the 16th by 8:30am.
 ### Marie-Eve Cousineau
 * [Repository](https://github.com/evoucou/CART353/blob/master/50ideas.pdf)
  - NOTE : The ID number on the PDF is wrong. It should be 40064423
+
+### Liane Decary-Chen
+* [Repository](https://github.com/lilidecary/Cart353_Liane/blob/master/Assignments/Liane_50Ideas.pdf)
