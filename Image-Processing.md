@@ -65,3 +65,6 @@ Repository: https://github.com/masha-krotkykh/CART353/tree/master/exercises/Imag
 
 ### Sebastian Beltran
 [Repository](https://github.com/sfba96/CART_353/tree/master/Image_Processing)
+
+### Marie-Eve Cousineau
+[Repository](https://github.com/evoucou/CART353/tree/master/ImageProcessing)
