@@ -28,3 +28,8 @@ This assignment is due on January the 30th by 8:30am.
 ### Sample Sampleson
 
 * Repository: https://github.com/rillakhaled/CART353_2018/tree/master/SampleProject/ResearchEvidence
+
+### Simon-Albert Boudreault
+
+* [Repository](https://github.com/saboudreault/CART353/wiki/Research-Evidence-and-UML-Diagram)
+
