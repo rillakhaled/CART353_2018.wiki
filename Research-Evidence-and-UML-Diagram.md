@@ -40,3 +40,7 @@ This assignment is due on January the 30th by 8:30am.
 ### Ana-Maria Arrese
 
 * [Repository](https://github.com/anamarrese/CART353/tree/master/Assignments/Research%20Evidence%20and%20UML%20Diagram)
+
+### Maedeh Sharifi
+
+* [Repository](https://github.com/MaedehSharifi/CART353/tree/master/ResearchEvidence)
