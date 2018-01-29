@@ -33,3 +33,7 @@ This assignment is due on January the 30th by 8:30am.
 
 * [Repository](https://github.com/saboudreault/CART353/wiki/Research-Evidence-and-UML-Diagram)
 
+### Masha Krotkykh
+
+* [Repository](https://github.com/masha-krotkykh/CART353/tree/master/ResearchEvidence)
+
