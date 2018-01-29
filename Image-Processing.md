@@ -92,3 +92,6 @@ Repository: https://github.com/rillakhaled/CART353_2018/tree/master/SampleAssign
 
 ### Ebrahim Badawi (Ebby)
 [Repository](https://github.com/badebi/CART353/tree/master/Image%20Processing/Image_Processing)
+
+### Cody Gaudet
+[Repository](https://github.com/Cody1616/CART353/tree/master/Exercises/Exercise2)
