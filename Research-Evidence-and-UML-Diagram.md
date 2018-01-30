@@ -68,3 +68,7 @@ This assignment is due on January the 30th by 8:30am.
 ### Codrin Tablan Negrei
 
 * [Repository](https://github.com/Kodrin/cart353/tree/master/ResearchEvidence)
+
+### Michelle Samson
+
+* [Repository](https://github.com/WonderPotato/CART353/tree/master/Assignments/ResearchEvidenceUML)
