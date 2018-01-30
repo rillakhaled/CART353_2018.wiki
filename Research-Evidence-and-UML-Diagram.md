@@ -44,3 +44,7 @@ This assignment is due on January the 30th by 8:30am.
 ### Maedeh Sharifi
 
 * [Repository](https://github.com/MaedehSharifi/CART353/tree/master/ResearchEvidence)
+
+### Christopher Cenci 
+
+* [Repository](https://github.com/Cencu/CART353/tree/master/Research%20Evidence%20and%20UML%20Diagram)
