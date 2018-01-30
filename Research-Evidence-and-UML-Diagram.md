@@ -72,3 +72,7 @@ This assignment is due on January the 30th by 8:30am.
 ### Michelle Samson
 
 * [Repository](https://github.com/WonderPotato/CART353/tree/master/Assignments/ResearchEvidenceUML)
+
+### Loreanna Lastoria
+
+* [Repository](https://github.com/loreannalastoria/CART353/tree/master/Island%20Project/ResearchEvidence)
