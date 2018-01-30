@@ -61,3 +61,6 @@ This assignment is due on January the 30th by 8:30am.
 
 * [Repository](https://github.com/evoucou/CART353/tree/master/ResearchEvidence)
 
+### Kyle Gapulan
+
+* [Repository](https://github.com/kgapula/cart353/tree/master/assignments/ResearchEvidence_UML)
