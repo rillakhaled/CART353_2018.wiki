@@ -76,3 +76,6 @@ This assignment is due on January the 30th by 8:30am.
 ### Loreanna Lastoria
 
 * [Repository](https://github.com/loreannalastoria/CART353/tree/master/Island%20Project/ResearchEvidence)
+
+### Cody Gaudet
+* [Repository](https://github.com/Cody1616/CART353/tree/master/Exercises/UML-Presentation)
