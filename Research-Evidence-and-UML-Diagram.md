@@ -77,9 +77,15 @@ This assignment is due on January the 30th by 8:30am.
 
 * [Repository](https://github.com/loreannalastoria/CART353/tree/master/Island%20Project/ResearchEvidence)
 
+### Jennifer Powroznyk
+* [Repository](https://github.com/jenpowroznyk/CART353/tree/master/Research%20Evidence%20and%20UML%20Diagram)
+
+
 ### Cody Gaudet
 * [Repository](https://github.com/Cody1616/CART353/tree/master/Exercises/UML-Presentation)
 
 
 ### Celeste Pimm
 * [Repository](https://github.com/CelAria/CART353/tree/master/ResearchEvidence)
+
+
