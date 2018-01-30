@@ -90,3 +90,6 @@ This assignment is due on January the 30th by 8:30am.
 
 ### Ebby Badawi
 * [Repository](https://github.com/badebi/CART353/tree/master/ResearchEvidence)
+
+### Sebastian Beltran
+* [Repository](https://github.com/sfba96/CART_353/tree/master/ResearchEvidence)
