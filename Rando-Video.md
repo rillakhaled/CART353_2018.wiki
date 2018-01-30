@@ -21,6 +21,9 @@ This assignment is due on February the 6th at 8:30am.
     * A link to a folder in your cart353 repository on github.com titled “RandomVideoAssignment”, which should contain all of your code as well as any video files your code relies on.
 1. Check to make sure your links work and that everything that should be there is there.
 
+
 ## Submissions
 
-### John Doe
+### Sample Sampleson
+
+Repository: https://github.com/rillakhaled/CART353_2018/tree/master/SampleAssignments/RandoVideo
