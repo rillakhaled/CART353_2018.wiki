@@ -44,7 +44,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 
 ### Session 6: 13th February
 * Special topic: Agile software development
-* Additional topic: JSON
+* Additional topic: p5.js
 * Technical topic: Forces
   * [Chapter 2: Forces, *Nature of Code*](http://natureofcode.com/book/chapter-2-forces/)
 * Exercise: Make a start on [[Forceful]] assignment.
@@ -76,7 +76,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 ### Session 10: 20th March
 * **Deadline: [[Particles Everywhere]]**
 * Special topic: Alternative programming paradigms
-* Additional topic: p5.js
+* Additional topic: JSON
 * Technical topic: Genetic Algorithms
   * [Chapter 9: The Evolution of Code, *Nature of Code*](http://natureofcode.com/book/chapter-9-the-evolution-of-code/)
 
