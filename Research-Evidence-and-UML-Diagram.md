@@ -14,27 +14,27 @@ For this assignment, you are to research this concept to better understand what 
 
 Order of presentations:
 
-Codrin
-Maedeh
-Michelle
-Matthew
-Robin
-Jennifer
-Celeste
-Matteo
-Cayla
-Loreanna
-Mariia
-Matthew
-Clothilde
-Kyle
-Jérémie
-Liane
-Marie-Ève
-Christopher
-Simon-Albert
-Sebastian
-Ebrahim
+Codrin,
+Maedeh,
+Michelle,
+Matthew,
+Robin,
+Jennifer,
+Celeste,
+Matteo, 
+Cayla,
+Loreanna,
+Mariia,
+Matthew,
+Clothilde,
+Kyle,
+Jérémie,
+Liane,
+Marie-Ève,
+Christopher,
+Simon-Albert,
+Sebastian,
+Ebrahim,
 Ana-Maria
 
 ### Due date
