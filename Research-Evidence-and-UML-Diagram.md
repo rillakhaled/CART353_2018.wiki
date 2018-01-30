@@ -64,3 +64,7 @@ This assignment is due on January the 30th by 8:30am.
 ### Kyle Gapulan
 
 * [Repository](https://github.com/kgapula/cart353/tree/master/assignments/ResearchEvidence_UML)
+
+### Codrin Tablan Negrei
+
+* [Repository](https://github.com/Kodrin/cart353/tree/master/ResearchEvidence)
