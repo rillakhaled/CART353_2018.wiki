@@ -120,4 +120,4 @@ This assignment is due on January the 30th by 8:30am.
 * [Repository](https://github.com/sfba96/CART_353/tree/master/ResearchEvidence)
 
 ### Jeremie Desmarais
-* [Repository] (https://github.com/flajtamakapra/cart353/tree/master/REU)
+* [Repository](https://github.com/flajtamakapra/cart353/tree/master/REU)
