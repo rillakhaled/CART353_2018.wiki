@@ -79,3 +79,7 @@ This assignment is due on January the 30th by 8:30am.
 
 ### Cody Gaudet
 * [Repository](https://github.com/Cody1616/CART353/tree/master/Exercises/UML-Presentation)
+
+
+### Celeste Pimm
+* [Repository](https://github.com/CelAria/CART353/tree/master/ResearchEvidence)
