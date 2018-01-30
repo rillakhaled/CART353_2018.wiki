@@ -52,3 +52,7 @@ This assignment is due on January the 30th by 8:30am.
 ### Matthew Halpenny 
 
 * [Repository](https://github.com/mhalpenny/CART353/tree/master/Assignments/Research%20%26%20UML)
+
+### Matteo Mannarino
+
+* [Repository](https://github.com/matteomannarino/CART353/tree/master/Research%20%26%20UML%20Diagram)
