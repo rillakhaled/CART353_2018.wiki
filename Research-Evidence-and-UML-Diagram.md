@@ -12,6 +12,31 @@ For this assignment, you are to research this concept to better understand what 
 * your current best guess as how to computationally model components of the concept based on your research
 * a UML class diagram explaining your current plan for how you will build your project
 
+Order of presentations:
+
+Codrin
+Maedeh
+Michelle
+Matthew
+Robin
+Jennifer
+Celeste
+Matteo
+Cayla
+Loreanna
+Mariia
+Matthew
+Clothilde
+Kyle
+Jérémie
+Liane
+Marie-Ève
+Christopher
+Simon-Albert
+Sebastian
+Ebrahim
+Ana-Maria
+
 ### Due date
 
 This assignment is due on January the 30th by 8:30am.
