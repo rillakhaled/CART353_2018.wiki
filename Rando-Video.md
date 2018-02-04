@@ -27,3 +27,7 @@ This assignment is due on February the 6th at 8:30am.
 ### Sample Sampleson
 
 Repository: https://github.com/rillakhaled/CART353_2018/tree/master/SampleAssignments/RandoVideo
+
+### Simon-Albert Boudreault
+
+[Repository](https://github.com/saboudreault/CART353/tree/master/RandoVideo)
