@@ -30,4 +30,4 @@ Repository: https://github.com/rillakhaled/CART353_2018/tree/master/SampleAssign
 
 ### Simon-Albert Boudreault
 
-[Repository](https://github.com/saboudreault/CART353/tree/master/RandoVideo)
+* [Repository](https://github.com/saboudreault/CART353/tree/master/RandoVideo)
