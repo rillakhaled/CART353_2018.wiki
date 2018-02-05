@@ -31,3 +31,7 @@ Repository: https://github.com/rillakhaled/CART353_2018/tree/master/SampleAssign
 ### Simon-Albert Boudreault
 
 * [Repository](https://github.com/saboudreault/CART353/tree/master/RandoVideo)
+
+### Matthew Halpenny
+
+* [Repository](https://github.com/mhalpenny/CART353/tree/master/Assignments/RandoVid/MatthewHalpenny_RandomVideo)
