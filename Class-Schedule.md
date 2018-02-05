@@ -48,6 +48,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 * Technical topic: Forces
   * [Chapter 2: Forces, *Nature of Code*](http://natureofcode.com/book/chapter-2-forces/)
 * Exercise: Make a start on [[Forceful]] assignment.
+* Note that [[Initial Prototype]] assignment is beginning to loom in the middle distance.
 
 ### 19th – 25th FEBRUARY: READING WEEK
 
