@@ -73,3 +73,7 @@ Repository: https://github.com/rillakhaled/CART353_2018/tree/master/SampleAssign
 ### Michelle Samson
 * [Repository](https://github.com/WonderPotato/CART353/tree/master/Assignments/RandomVideoAssignment)
 
+### Loreanna Lastoria
+* [Repository](https://github.com/loreannalastoria/CART353/tree/master/RandoVideo)
+
+
