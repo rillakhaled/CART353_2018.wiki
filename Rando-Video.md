@@ -53,4 +53,4 @@ Repository: https://github.com/rillakhaled/CART353_2018/tree/master/SampleAssign
 * [Repository](https://github.com/Kodrin/cart353/tree/master/RandomVideoAssignment)
 
 ### Cayla Leung
-* [Repository](https://github.com/c-yla/CART353/blob/master/RandoVideo.pde)
+* [Repository](https://github.com/c-yla/CART353/tree/master/RandomVideoAssignment)
