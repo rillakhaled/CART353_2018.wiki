@@ -55,6 +55,9 @@ Repository: https://github.com/rillakhaled/CART353_2018/tree/master/SampleAssign
 ### Cayla Leung
 * [Repository](https://github.com/c-yla/CART353/tree/master/RandomVideoAssignment)
 
+### Ebby Badawi
+* [Repository](https://github.com/badebi/CART353/tree/master/RandomVideoAssignment)
+
 ### Masha Krotkykh
 * [Repository](https://github.com/masha-krotkykh/CART353/tree/master/exercises/RandomVideoAssignment)
 
