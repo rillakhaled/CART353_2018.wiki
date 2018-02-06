@@ -67,4 +67,6 @@ Repository: https://github.com/rillakhaled/CART353_2018/tree/master/SampleAssign
 ### Jennifer Powroznyk
 * [Repository](https://github.com/jenpowroznyk/CART353/blob/master/rando_video)
 
+### Michelle Samson
+* [Repository](https://github.com/WonderPotato/CART353/tree/master/Assignments/RandomVideoAssignment)
 
