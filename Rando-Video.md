@@ -76,4 +76,5 @@ Repository: https://github.com/rillakhaled/CART353_2018/tree/master/SampleAssign
 ### Loreanna Lastoria
 * [Repository](https://github.com/loreannalastoria/CART353/tree/master/RandoVideo)
 
-
+### Jérémie Desmarais
+* [Repository](https://github.com/flajtamakapra/cart353/tree/master/RandoVideo)
