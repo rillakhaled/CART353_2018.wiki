@@ -63,3 +63,8 @@ Repository: https://github.com/rillakhaled/CART353_2018/tree/master/SampleAssign
 
 ### Matteo Mannarino
 * [Repository](https://github.com/matteomannarino/CART353/tree/master/RandoVideo)
+
+### Jennifer Powroznyk
+* [Repository](https://github.com/jenpowroznyk/CART353/blob/master/rando_video)
+
+
