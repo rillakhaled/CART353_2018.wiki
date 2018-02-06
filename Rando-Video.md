@@ -57,3 +57,6 @@ Repository: https://github.com/rillakhaled/CART353_2018/tree/master/SampleAssign
 
 ### Masha Krotkykh
 * [Repository](https://github.com/masha-krotkykh/CART353/tree/master/exercises/RandomVideoAssignment)
+
+### Marie-Eve Cousineau
+* [Repository](https://github.com/evoucou/CART353/tree/master/RandoVideo)
