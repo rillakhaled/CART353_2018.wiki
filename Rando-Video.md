@@ -47,3 +47,7 @@ Repository: https://github.com/rillakhaled/CART353_2018/tree/master/SampleAssign
 ### Maedeh Sharifi
 
 * [Repository](https://github.com/MaedehSharifi/CART353/tree/master/RandomVideo)
+
+### Codrin Tablan Negrei
+
+* [Repository](https://github.com/Kodrin/cart353/tree/master/RandomVideoAssignment)
