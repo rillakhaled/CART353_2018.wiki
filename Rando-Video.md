@@ -60,3 +60,6 @@ Repository: https://github.com/rillakhaled/CART353_2018/tree/master/SampleAssign
 
 ### Marie-Eve Cousineau
 * [Repository](https://github.com/evoucou/CART353/tree/master/RandoVideo)
+
+### Matteo Mannarino
+* [Repository](https://github.com/matteomannarino/CART353/tree/master/RandoVideo)
