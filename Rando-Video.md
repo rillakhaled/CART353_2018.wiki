@@ -43,3 +43,7 @@ Repository: https://github.com/rillakhaled/CART353_2018/tree/master/SampleAssign
 ### Christopher Cenci
 
 * [Repository](https://github.com/Cencu/CART353/tree/master/Rando_Video)
+
+### Maedeh Sharifi
+
+* [Repository](https://github.com/MaedehSharifi/CART353/tree/master/RandomVideo)
