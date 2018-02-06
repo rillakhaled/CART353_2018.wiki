@@ -35,3 +35,7 @@ Repository: https://github.com/rillakhaled/CART353_2018/tree/master/SampleAssign
 ### Matthew Halpenny
 
 * [Repository](https://github.com/mhalpenny/CART353/tree/master/Assignments/RandoVid/MatthewHalpenny_RandomVideo)
+
+### Ana-Maria Arrese
+
+* [Repository](https://github.com/anamarrese/CART353/tree/master/Assignments/RandomVideoAssignment)
