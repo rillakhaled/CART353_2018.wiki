@@ -39,3 +39,7 @@ Repository: https://github.com/rillakhaled/CART353_2018/tree/master/SampleAssign
 ### Ana-Maria Arrese
 
 * [Repository](https://github.com/anamarrese/CART353/tree/master/Assignments/RandomVideoAssignment)
+
+### Christopher Cenci
+
+* [Repository](https://github.com/Cencu/CART353/tree/master/Rando_Video)
