@@ -78,3 +78,8 @@ Repository: https://github.com/rillakhaled/CART353_2018/tree/master/SampleAssign
 
 ### Jérémie Desmarais
 * [Repository](https://github.com/flajtamakapra/cart353/tree/master/RandoVideo)
+
+### Kyle Gapulan
+
+* [Repository](https://github.com/kgapula/cart353/tree/master/assignments/RandomVideo)
+
