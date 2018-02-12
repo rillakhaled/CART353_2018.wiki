@@ -18,3 +18,16 @@ Use graphics creatively. I like [The Noun Project](https://thenounproject.com/),
 ### Due date
 
 This assignment is due on February the 27th at 8:30am.
+
+On this page in the "Submissions" section below, by or before the due date following the format indicated, add
+
+1. Your name
+  * A link to a folder in your cart353 repository on github.com titled “ForcesAssignment”, which should contain all of your code as well as any image files your code relies on.
+  * Check to make sure your links work and that everything that should be there is there.
+1. Check to make sure your links work and that everything that should be there is there.
+
+##Submissions
+
+###John Doe
+
+Repository: https://github.com/rillakhaled/cart353_2018/tree/master/SampleAssignments/ForcesAssignment
