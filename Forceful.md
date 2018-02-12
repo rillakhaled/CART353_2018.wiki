@@ -13,7 +13,7 @@ Your task is to do just this: make a simple 2D world based on the roll mechanic 
 * Entities that can “amass” other objects (hint hint)
 * The presence of other forces in your world too i.e. oil slicks, sand, etc.
 
-Use graphics creatively. I like [The Noun Project] (https://thenounproject.com/).
+Use graphics creatively. I like [The Noun Project](https://thenounproject.com/), there are lots of other open source image possibilities, or make your own!
 
 ### Due date
 
