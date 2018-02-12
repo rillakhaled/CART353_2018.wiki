@@ -1,4 +1,4 @@
-### The Task
+## The Task
 
 By now you should know how to work with vectors and model gravitational force between objects.
 
@@ -15,7 +15,7 @@ Your task is to do just this: make a simple 2D world based on the roll mechanic 
 
 Use graphics creatively. I like [The Noun Project](https://thenounproject.com/), there are lots of other open source image possibilities, or make your own!
 
-### Due date
+## Due date
 
 This assignment is due on February the 27th at 8:30am.
 
@@ -26,8 +26,8 @@ On this page in the "Submissions" section below, by or before the due date follo
   * Check to make sure your links work and that everything that should be there is there.
 1. Check to make sure your links work and that everything that should be there is there.
 
-##Submissions
+## Submissions
 
-###John Doe
+### John Doe
 
 Repository: https://github.com/rillakhaled/cart353_2018/tree/master/SampleAssignments/ForcesAssignment
