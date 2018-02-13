@@ -124,3 +124,5 @@ This assignment is due on January the 30th by 8:30am.
 
 ### Cayla Leung
 * [Repository](https://github.com/c-yla/CART353/tree/master/Research%20Evidence%20and%20UML%20Diagram)
+### Matthew Salaciak
+*[Repository](https://github.com/msalaciak/CART353/tree/master/Assignments/Research%20Evidence%20and%20UML%20Diagram)
