@@ -83,3 +83,7 @@ Repository: https://github.com/rillakhaled/CART353_2018/tree/master/SampleAssign
 
 * [Repository](https://github.com/kgapula/cart353/tree/master/assignments/RandomVideo)
 
+### Matthew Salaciak
+
+*[Repository](https://github.com/msalaciak/CART353/tree/master/Assignments/Rand_Video)
+
