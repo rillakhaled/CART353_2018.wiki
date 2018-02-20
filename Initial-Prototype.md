@@ -28,7 +28,7 @@ This assignment is due on March the 6th by 8:30am.
 
 1. On this page in the "Submissions" section below, by or before the due date following the format indicated, add
     * Your name
-    * A link to a folder in your cart353 repository on github.com titled “Prototype 1”, which should contain your code, any other presentation materials (for example, your design research questions), and an artist’s statement in a README.md
+    * A link to a folder in your cart353 repository on github.com titled “Initial Prototype”, which should contain your code, any other presentation materials (for example, your design research questions), and an artist’s statement in a README.md
 1. Be ready to give your presentation when your name is called. All presentations will be run from the desktop computer.
 
 
@@ -37,4 +37,4 @@ This assignment is due on March the 6th by 8:30am.
 
 ### John Doe
 
-* Repository: https://github.com/rillakhaled/cart353Hub/tree/master/SampleProject/Prototype1
+* Repository: https://github.com/rillakhaled/cart353Hub/tree/master/SampleProject/InitialPrototype
