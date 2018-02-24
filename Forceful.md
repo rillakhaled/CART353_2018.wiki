@@ -31,3 +31,7 @@ On this page in the "Submissions" section below, by or before the due date follo
 ### John Doe
 
 Repository: https://github.com/rillakhaled/cart353_2018/tree/master/SampleAssignments/ForcefulAssignment
+
+### Codrin Tablan Negrei
+
+Repository: https://github.com/Kodrin/cart353/tree/master/ForcefulAssignment
