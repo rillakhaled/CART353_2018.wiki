@@ -66,10 +66,10 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 * *No special topic*
 * *No technical topic*
 * Initial prototype individual presentations
+* Additional topic: JSON
 
 ### Session 9: 13th March
 * Special topic: Software design patterns
-* Special topic: Unit testing and debugging
 * Technical topic: Particle systems
   * [Chapter 4: Particle Systems, *Nature of Code*](http://natureofcode.com/book/chapter-4-particle-systems/)
 * Brainstorming: [[What can we use particle systems for?]]
@@ -78,7 +78,6 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 ### Session 10: 20th March
 * **Deadline: [[Particles Everywhere]]**
 * Special topic: Alternative programming paradigms
-* Additional topic: JSON
 * Technical topic: Genetic Algorithms
   * [Chapter 9: The Evolution of Code, *Nature of Code*](http://natureofcode.com/book/chapter-9-the-evolution-of-code/)
 
