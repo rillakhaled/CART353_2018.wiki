@@ -82,7 +82,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
   * [Chapter 9: The Evolution of Code, *Nature of Code*](http://natureofcode.com/book/chapter-9-the-evolution-of-code/)
 
 ### Session 11: 27th March
-* Special topic: Open source development and licensing
+* *No special topic*
 * Technical topic: Neural networks
   * [Chapter 10: Neural Networks, *Nature of Code*](http://natureofcode.com/book/chapter-10-neural-networks/)
 
