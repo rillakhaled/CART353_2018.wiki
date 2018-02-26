@@ -35,3 +35,7 @@ Repository: https://github.com/rillakhaled/cart353_2018/tree/master/SampleAssign
 ### Codrin Tablan Negrei
 
 Repository: https://github.com/Kodrin/cart353/tree/master/ForcefulAssignment
+
+### Ana-Maria Arrese
+
+Repository: https://github.com/anamarrese/CART353/tree/master/Assignments/ForcefulAssignment
