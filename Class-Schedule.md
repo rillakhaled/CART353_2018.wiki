@@ -57,7 +57,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 * Special topic: Unit testing and debugging
 * Technical topic: Oscillation
   * [Chapter 3: Oscillation, *Nature of Code*](http://natureofcode.com/book/chapter-3-oscillation/)
-* Additional topic: Kinect (Sam Bourgault) - who is using this version of the KinectPV2 library: Here is the version of the library I used to isolate the body from the background: https://github.com/ThomasLengeling/KinectPV2/releases/tag/0.7.2
+* Additional topic: Kinect (Sam Bourgault) - who is using this version of the KinectPV2 library: https://github.com/ThomasLengeling/KinectPV2/releases/tag/0.7.2
 
 * Heads up about upcoming [[Initial Prototype]] assignment
 * Exercise: [[Developing an artist's statement]]
