@@ -56,3 +56,6 @@ Repository: https://github.com/Kodrin/cart353/tree/master/ForcefulAssignment
 
 ### Kyle Gapulan
 * [Repository](https://github.com/kgapula/cart353/tree/master/assignments/ForcefulAssignment)
+
+### Matteo Mannarino
+* [Repository] (https://github.com/matteomannarino/CART353/tree/master/ForcefulAssignment)
