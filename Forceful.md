@@ -44,3 +44,6 @@ Repository: https://github.com/Kodrin/cart353/tree/master/ForcefulAssignment
 
 ### Matthew Halpenny
 * [Repository](https://github.com/mhalpenny/CART353/tree/master/Assignments/Forceful/Final/MHalpenny_Forceful)
+
+### Maedeh Sharifi
+* [Repository](https://github.com/MaedehSharifi/CART353/tree/master/Forceful)
