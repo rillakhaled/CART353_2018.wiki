@@ -96,11 +96,11 @@ For further information, please consult:
 |**Assignment**| | |
 | [[Image Processing]] | 23.01 | 3% |
 | [[Rando Video]] | 06.02 | 3% |
-| [[Forces]] | 27.02 | 3% |
+| [[Forceful]] | 27.02 | 3% |
 | [[Particles Everywhere]] | 21.03 | 3% |
 | **Project** | | |
 | [[50 Ideas]] | 16.01 | 3% |
-| [[Research Evidence & UML Diagram]] | 30.01 | 10% |
+| [[Research Evidence and UML Diagram]] | 30.01 | 10% |
 | [[Initial Prototype]] + presentation + artist's statement| 06.03 | 15% |
 | [[Final Prototype]] + presentation + artist's statement| 10.04 | 40% |
 | **Participation** | Throughout | 20% |
