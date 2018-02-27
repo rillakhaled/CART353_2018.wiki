@@ -66,3 +66,5 @@ Repository: https://github.com/Kodrin/cart353/tree/master/ForcefulAssignment
 ### Jennifer Powroznyk
 * [Repository](https://github.com/jenpowroznyk/CART353/blob/master/Forces)
 
+### Loreanna Lastoria
+* [Repository](https://github.com/loreannalastoria/CART353/tree/master/Force)
