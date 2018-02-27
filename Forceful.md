@@ -53,3 +53,6 @@ Repository: https://github.com/Kodrin/cart353/tree/master/ForcefulAssignment
 
 ### Masha Krotkykh
 * [Repository](https://github.com/masha-krotkykh/CART353/tree/master/exercises/ForcefulAssignment)
+
+### Kyle Gapulan
+* [Repository](https://github.com/kgapula/cart353/tree/master/assignments/ForcefulAssignment)
