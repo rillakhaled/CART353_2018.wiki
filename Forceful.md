@@ -41,3 +41,6 @@ Repository: https://github.com/Kodrin/cart353/tree/master/ForcefulAssignment
 
 ### Jérémie Desmarais
 * [Repository](https://github.com/flajtamakapra/cart353/tree/master/Force)
+
+### Matthew Halpenny
+* [Repository](https://github.com/mhalpenny/CART353/tree/master/Assignments/Forceful/Final/MHalpenny_Forceful)
