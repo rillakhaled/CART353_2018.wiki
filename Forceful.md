@@ -73,4 +73,4 @@ Repository: https://github.com/Kodrin/cart353/tree/master/ForcefulAssignment
 * [Repository](https://github.com/evoucou/CART353/tree/master/Forceful)
 
 ### Celeste Pimm
-* [Repository] https://github.com/CelAria/CART353/tree/master/ForcefulAssignment
+* [Repository](https://github.com/CelAria/CART353/tree/master/ForcefulAssignment)
