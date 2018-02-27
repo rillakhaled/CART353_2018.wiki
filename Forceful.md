@@ -68,3 +68,6 @@ Repository: https://github.com/Kodrin/cart353/tree/master/ForcefulAssignment
 
 ### Loreanna Lastoria
 * [Repository](https://github.com/loreannalastoria/CART353/tree/master/Force)
+
+### Marie-Eve Cousineau
+* [Repository](https://github.com/evoucou/CART353/tree/master/Forceful)
