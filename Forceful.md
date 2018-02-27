@@ -77,3 +77,6 @@ Repository: https://github.com/Kodrin/cart353/tree/master/ForcefulAssignment
 
 ### Matthew Salaciak
 * [Repository](https://github.com/msalaciak/CART353/tree/master/Assignments/Forceful)
+
+### Sebastian Beltran
+* [Repository](https://github.com/sfba96/CART_353/tree/master/Forceful)
