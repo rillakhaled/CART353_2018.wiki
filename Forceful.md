@@ -80,3 +80,6 @@ Repository: https://github.com/Kodrin/cart353/tree/master/ForcefulAssignment
 
 ### Sebastian Beltran
 * [Repository](https://github.com/sfba96/CART_353/tree/master/Forceful)
+
+### Michelle Samson
+* [Repository](https://github.com/WonderPotato/CART353/tree/master/Assignments/ForcefulAssignment)
