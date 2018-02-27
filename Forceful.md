@@ -38,3 +38,6 @@ Repository: https://github.com/Kodrin/cart353/tree/master/ForcefulAssignment
 
 ### Ana-Maria Arrese
 * [Repository](https://github.com/anamarrese/CART353/tree/master/Assignments/ForcefulAssignment)
+
+### Jérémie Desmarais
+* [Repository](https://github.com/flajtamakapra/cart353/tree/master/Force)
