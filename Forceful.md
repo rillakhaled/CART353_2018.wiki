@@ -50,3 +50,6 @@ Repository: https://github.com/Kodrin/cart353/tree/master/ForcefulAssignment
 
 ### Christopher Cenci
 * [Repository](https://github.com/Cencu/CART353/tree/master/ForceFul)
+
+### Masha Krotkykh
+* [Repository](https://github.com/masha-krotkykh/CART353/tree/master/exercises/ForcefulAssignment)
