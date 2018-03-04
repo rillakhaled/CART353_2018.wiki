@@ -38,3 +38,7 @@ This assignment is due on March the 6th by 8:30am.
 ### John Doe
 
 * Repository: https://github.com/rillakhaled/cart353Hub/tree/master/SampleProject/InitialPrototype
+
+### Simon-Albert Boudreault
+
+* [Repository](https://github.com/saboudreault/CART353/wiki/Initial-Prototype)
