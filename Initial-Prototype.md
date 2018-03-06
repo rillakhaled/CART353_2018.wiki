@@ -94,3 +94,6 @@ This assignment is due on March the 6th by 8:30am.
 
 ### Cody Gaudet
 * [Repository](https://github.com/Cody1616/CART353/tree/master/Exercises/Prototype%201)
+
+### Masha Krotkykh
+* [Repository](https://github.com/masha-krotkykh/CART353/tree/master/FinalProject/finalProject)
