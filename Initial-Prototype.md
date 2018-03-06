@@ -88,3 +88,6 @@ This assignment is due on March the 6th by 8:30am.
 
 ### Sebastian Beltran
 * [Repository](https://github.com/sfba96/CART_353/tree/master/Initial%20Prototype)
+
+### Kyle Gapulan
+* [Repository](https://github.com/kgapula/cart353/tree/master/assignments/InitialPrototype)
