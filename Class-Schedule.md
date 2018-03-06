@@ -78,18 +78,19 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 
 ### Session 10: 20th March
 * **Deadline: [[Particles Everywhere]]**
+* Nic Watson on Minecraft modding and using eclipse
+* NB: Rilla is away at GDC
+
+### Session 11: 27th March
 * Special topic: Alternative programming paradigms
+* *No special topic*
 * Technical topic: Genetic Algorithms
   * [Chapter 9: The Evolution of Code, *Nature of Code*](http://natureofcode.com/book/chapter-9-the-evolution-of-code/)
 
-### Session 11: 27th March
+### Session 12: 3rd April
 * *No special topic*
 * Technical topic: Neural networks
   * [Chapter 10: Neural Networks, *Nature of Code*](http://natureofcode.com/book/chapter-10-neural-networks/)
-
-### Session 12: 3rd April
-* *No special topic*
-* *No technical topic*
 * Studio time
 
 ### Session 13: 10th April
