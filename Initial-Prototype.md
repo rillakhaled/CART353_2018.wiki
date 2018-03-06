@@ -85,3 +85,6 @@ This assignment is due on March the 6th by 8:30am.
 
 ### Loreanna Lastoria
 * [Repository](https://github.com/loreannalastoria/CART353/tree/master/Initial%20Prototype)
+
+### Sebastian Beltran
+* [Repository](https://github.com/sfba96/CART_353/tree/master/Initial%20Prototype)
