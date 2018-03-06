@@ -74,3 +74,8 @@ This assignment is due on March the 6th by 8:30am.
 ### Christopher Cenci 
 
 * [Repository](https://github.com/Cencu/CART353/tree/master/Initial_Prototype)
+
+### Jennifer Powroznyk
+
+* [Repository](https://github.com/jenpowroznyk/CART353/wiki/Concept-(Prototype))
+* [Repository](https://github.com/jenpowroznyk/CART353/tree/master/Powroznyk_Jennifer_Prototype)
