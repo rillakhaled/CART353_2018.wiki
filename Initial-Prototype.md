@@ -54,3 +54,7 @@ This assignment is due on March the 6th by 8:30am.
 ### Matteo Mannarino
 
 * [Repository](https://github.com/matteomannarino/CART353/tree/master/InitialPrototype)
+
+### Marie-Eve Cousineau
+
+* [Repository](https://github.com/evoucou/CART353/tree/master/Prototype)
