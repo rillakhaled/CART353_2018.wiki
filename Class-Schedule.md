@@ -67,10 +67,10 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 * *No special topic*
 * *No technical topic*
 * Initial prototype individual presentations
-* Additional topic: JSON
 
 ### Session 9: 13th March
 * Special topic: Software design patterns
+* Additional topic: JSON
 * Technical topic: Particle systems
   * [Chapter 4: Particle Systems, *Nature of Code*](http://natureofcode.com/book/chapter-4-particle-systems/)
 * Brainstorming: [[What can we use particle systems for?]]
