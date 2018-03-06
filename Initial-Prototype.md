@@ -91,3 +91,6 @@ This assignment is due on March the 6th by 8:30am.
 
 ### Kyle Gapulan
 * [Repository](https://github.com/kgapula/cart353/tree/master/assignments/InitialPrototype)
+
+### Cody Gaudet
+* [Repository](https://github.com/Cody1616/CART353/tree/master/Exercises/Prototype%201)
