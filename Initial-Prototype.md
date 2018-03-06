@@ -80,6 +80,8 @@ This assignment is due on March the 6th by 8:30am.
 * [Presentation](https://github.com/jenpowroznyk/CART353/wiki/Concept-(Prototype))
 * [Repository](https://github.com/jenpowroznyk/CART353/tree/master/Powroznyk_Jennifer_Prototype)
 
-
 ### Cayla Leung
 * [Repository](https://github.com/c-yla/CART353/tree/master/Initial_prototype)
+
+### Loreanna Lastoria
+* [Repository](https://github.com/loreannalastoria/CART353/tree/master/Initial%20Prototype)
