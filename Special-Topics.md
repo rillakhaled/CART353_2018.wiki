@@ -30,7 +30,6 @@
   * Matt
   * Matt
 
-## 20.03: Alternative programming paradigms
+## 27.03: Alternative programming paradigms
   * Ebrahim
   * Codrin
-  * Robin
