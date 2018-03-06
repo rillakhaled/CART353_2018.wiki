@@ -50,3 +50,7 @@ This assignment is due on March the 6th by 8:30am.
 ### Jérémie Desmarais
 
 * [Repository](https://github.com/flajtamakapra/cart353/tree/master/finalProject)
+
+### Matteo Mannarino
+
+* [Repository](https://github.com/matteomannarino/CART353/tree/master/InitialPrototype)
