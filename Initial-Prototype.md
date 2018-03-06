@@ -58,3 +58,7 @@ This assignment is due on March the 6th by 8:30am.
 ### Marie-Eve Cousineau
 
 * [Repository](https://github.com/evoucou/CART353/tree/master/Prototype)
+
+### Ana-Maria Arrese
+
+* [Repository](https://github.com/anamarrese/CART353/tree/master/Assignments/Initial%20Prototype)
