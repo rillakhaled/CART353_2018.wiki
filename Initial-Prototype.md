@@ -42,3 +42,7 @@ This assignment is due on March the 6th by 8:30am.
 ### Simon-Albert Boudreault
 
 * [Repository](https://github.com/saboudreault/CART353/wiki/Initial-Prototype)
+
+### Michelle Samson
+
+* [Repository](https://github.com/WonderPotato/CART353/tree/master/Assignments/InitialPrototype)
