@@ -46,3 +46,5 @@ This assignment is due on March the 6th by 8:30am.
 ### Michelle Samson
 
 * [Repository](https://github.com/WonderPotato/CART353/tree/master/Assignments/InitialPrototype)
+
+### Jérémie Desmarais
