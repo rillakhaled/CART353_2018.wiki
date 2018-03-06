@@ -66,3 +66,7 @@ This assignment is due on March the 6th by 8:30am.
 ### Codrin Tablan Negrei
 
 * [Repository](https://github.com/Kodrin/cart353/tree/master/FinalProject_IRO)
+
+### Maedeh Sharifi
+
+* [Repository](https://github.com/MaedehSharifi/CART353/tree/master/Initial%20Prototype)
