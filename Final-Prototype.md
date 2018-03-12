@@ -67,4 +67,4 @@ This assignment is due on April the 10th by 8:30am.
 
 ### John Doe
 
-* Repository: https://github.com/rillakhaled/cart353_2018/tree/master/SampleProject/Prototype1
+* Repository: https://github.com/rillakhaled/cart353_2018/tree/master/SampleProject/FinalPrototype
