@@ -4,7 +4,7 @@ The ongoing project in this class has been all about moving from the "What if...
 
 Over the semester, you've been working towards the following goals:
 
-* Demonstrating intermediate level object-oriented programming techniques in Processing.
+* Demonstrating intermediate level object-oriented programming techniques in Processing (or related language that you have **already discussed with me**).
 * Individually executing a software engineering project shaped around a research-creation objective.
 * Expressing an experiential intention in the form of a computational prototype.
 * Using the iterative design/development process to generate personal design research insights.
