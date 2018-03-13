@@ -94,10 +94,10 @@ For further information, please consult:
 | | Dates| Weight |
 | ------------- |-------------| -----:|
 |**Assignment**| | |
-| [[Image Processing]] | 23.01 | 3% |
-| [[Rando Video]] | 06.02 | 3% |
-| [[Forceful]] | 27.02 | 3% |
-| [[Particles Everywhere]] | 21.03 | 3% |
+| [[Image Processing]] | 23.01 | 4% |
+| [[Rando Video]] | 06.02 | 4% |
+| [[Forceful]] | 27.02 | 4% |
+| [[Particles Everywhere]] | 21.03 | 4% |
 | **Project** | | |
 | [[50 Ideas]] | 16.01 | 3% |
 | [[Research Evidence and UML Diagram]] | 30.01 | 10% |
@@ -105,6 +105,7 @@ For further information, please consult:
 | [[Final Prototype]] + presentation + artist's statement| 10.04 | 40% |
 | **Participation** | Throughout | 20% |
 
+NB: For the short assignments, we are using a "best of 3" system, with each of those 3 best assignments worth 4%.
 
 Participation includes: presence, special topic presentation, contribution in class (questions, helping others, class wiki contributions).
 
