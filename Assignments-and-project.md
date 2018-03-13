@@ -16,7 +16,7 @@ They will assessed according to the following criteria:
 * Complexity (level of ambition, use of concepts discussed in class)
 * Concept (creative, thoughtful)
 
-4% = Excellent
+4% = Excellent 
 3% = Very good  
 2% = Good  
 1% = Basic  
