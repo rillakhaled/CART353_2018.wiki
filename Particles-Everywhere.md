@@ -1,6 +1,6 @@
 ### The Task
 
-Particle systems are all about representing behaviours of groups of things. Write a Processing sketch that conveys behaviour for a particular environment (a big city? a hilly landscape in the countryside? the desert? the middle of the ocean? the sky?) and features particle systems conveying phenomena that might occur in that environment.
+Particle systems are all about representing behaviours of groups of things. Write a Processing sketch that conveys behaviour for a particular environment (a big city? a hilly landscape in the countryside? the desert? the middle of the ocean? a carwash?) and features particle systems conveying phenomena that might occur in that environment.
 
 Specifically, I will be looking for:
 
