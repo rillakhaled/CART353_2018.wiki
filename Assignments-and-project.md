@@ -6,7 +6,7 @@
 [[Particles Everywhere]]  
 
 ### Assignment grading rubric
-All of the assignments are worth 3%. They will assessed according to the following criteria:
+**Update**: We are using a "best of 3" system, and each of your best 3 assignments is worth 4%. They will assessed according to the following criteria:
 
 * Commenting (clear, headers and inline, attribution where appropriate)
 * Style (naming and structure, functions, OOP)
