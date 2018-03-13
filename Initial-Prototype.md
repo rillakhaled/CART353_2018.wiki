@@ -100,3 +100,6 @@ This assignment is due on March the 6th by 8:30am.
 
 ### Matthew Halpenny
 * [Repository](https://github.com/mhalpenny/CART353/tree/master/Assignments/Initial%20Prototype)
+
+### Matthew Salaciak
+*[Repository](https://github.com/msalaciak/CART353/tree/master/Assignments/InitialPrototype)
