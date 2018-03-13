@@ -97,3 +97,6 @@ This assignment is due on March the 6th by 8:30am.
 
 ### Masha Krotkykh
 * [Repository](https://github.com/masha-krotkykh/CART353/tree/master/FinalProject/InitialPrototype)
+
+### Matthew Halpenny
+* [Repository](https://github.com/mhalpenny/CART353/tree/master/Assignments/Initial%20Prototype)
