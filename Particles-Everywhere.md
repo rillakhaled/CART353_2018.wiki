@@ -26,9 +26,9 @@ On this page in the "Submissions" section below, by or before the due date follo
 
 ## Submissions
 
-###John Doe
+### John Doe
 
 Repository: https://github.com/rillakhaled/cart353Hub/tree/master/SampleAssignments/ParticlesEverywhere
 
-###Masha Krotkykh
+### Masha Krotkykh
 * [Repository](https://github.com/masha-krotkykh/CART353/tree/master/exercises/ParticlesEverywhere)
