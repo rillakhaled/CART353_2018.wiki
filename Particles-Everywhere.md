@@ -32,3 +32,6 @@ Repository: https://github.com/rillakhaled/cart353Hub/tree/master/SampleAssignme
 
 ### Masha Krotkykh
 * [Repository](https://github.com/masha-krotkykh/CART353/tree/master/exercises/ParticlesEverywhere)
+
+### Maedeh Sharifi
+* [Repository](https://github.com/MaedehSharifi/CART353/tree/master/ParticlesEverywhere)
