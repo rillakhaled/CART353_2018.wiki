@@ -37,4 +37,4 @@ Repository: https://github.com/rillakhaled/cart353Hub/tree/master/SampleAssignme
 * [Repository](https://github.com/MaedehSharifi/CART353/tree/master/ParticlesEverywhere)
 
 ### Kyle Gapulan
-* [Repository] (https://github.com/kgapula/cart353/tree/master/assignments/ParticlesEverywhere)
+* [Repository](https://github.com/kgapula/cart353/tree/master/assignments/ParticlesEverywhere)
