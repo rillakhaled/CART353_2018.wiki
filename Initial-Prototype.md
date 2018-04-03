@@ -102,7 +102,7 @@ This assignment is due on March the 6th by 8:30am.
 * [Repository](https://github.com/mhalpenny/CART353/tree/master/Assignments/Initial%20Prototype)
 
 ### Matthew Salaciak
-*[Repository](https://github.com/msalaciak/CART353/tree/master/Assignments/InitialPrototype)
+* [Repository](https://github.com/msalaciak/CART353/tree/master/Assignments/InitialPrototype)
 
 ### Liane Decary-Chen
-*[Repository](https://github.com/lilidecary/Cart353_Liane/tree/master/Project/Initial%20Prototype)
+* [Repository](https://github.com/lilidecary/Cart353_Liane/tree/master/Project/Initial%20Prototype)
