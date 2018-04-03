@@ -92,9 +92,10 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
   * [Chapter 10: Neural Networks, *Nature of Code*](http://natureofcode.com/book/chapter-10-neural-networks/)
 * Studio time
 
-### Session 13: 10th April
+### Session 13: 10th April: LAST DAY OF CLASS
 * Prototype presentations (will take about half of class time)
 * Studio time
 
 ### 17th April
 * **Deadline: [[Final Prototype]] + artist's statement**
+* NB: there is no class on this day.
