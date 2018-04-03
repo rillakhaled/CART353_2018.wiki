@@ -102,7 +102,7 @@ For further information, please consult:
 | [[50 Ideas]] | 16.01 | 3% |
 | [[Research Evidence and UML Diagram]] | 30.01 | 10% |
 | [[Initial Prototype]] + presentation + artist's statement| 06.03 | 15% |
-| [[Final Prototype]] + presentation + artist's statement| 10.04 | 40% |
+| [[Final Prototype]] + artist's statement| 17.04 | 40% |
 | **Participation** | Throughout | 20% |
 
 NB: For the short assignments, we are using a "best of 3" system, with each of those 3 best assignments worth 4%.
