@@ -18,15 +18,13 @@ This final prototype represents the culmination of all of this work. In terms of
 * Generation of design research insights.
 
 
-### Presentation
+### Presentation: still due on April 10th
 
-Prepare a presentation of about 5 minutes (excluding demonstration) to share with the class where you include:
+Prepare a presentation of about 5 minutes to share with the class where you include:
 
 * A brief introduction to your concept 
 * A summary of how you moved through your iterations
-* Design or research-creation insights generated as a result of the project
-
-After everyone has presented, we will have a block of time for demonstrations and trying out each other's projects.
+* A demonstration
 
 
 ### Artist's Statement
@@ -35,7 +33,7 @@ This should be a roughly 400 word artist's statement that briefly explains the u
 
 ## Due date
 
-This assignment is due on April the 10th by 8:30am.
+**New deadline**: This assignment is due on April the 17th by 8:30am.
 
 ## Grading rubric
 
@@ -59,8 +57,7 @@ This assignment is due on April the 10th by 8:30am.
 
 1. On this page in the "Submissions" section below, by or before the due date following the format indicated, add
     * Your name
-    * A link to a folder in your cart353 repository on github.com titled “Final Prototype”, which should contain your code and any special instructions required to run it, any other presentation materials, and an artist’s statement in a README.md
-2. Be ready to give your presentation when your name is called. 
+    * A link to a folder in your cart353 repository on github.com titled “Final Prototype”, which should contain your code and any special instructions required to run it, any of your presentation materials, and an artist’s statement in a README.md
 
 
 ## Submissions
