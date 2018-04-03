@@ -18,7 +18,7 @@ This final prototype represents the culmination of all of this work. In terms of
 * Generation of design research insights.
 
 
-### Presentation: **still due on April 10th**
+### Presentation: **still due on April 10th, our last day of class**
 
 Prepare a presentation of about 5 minutes to share with the class where you include:
 
@@ -33,7 +33,7 @@ This should be a roughly 400 word artist's statement that briefly explains the u
 
 ## Due date
 
-**New deadline**: The final prototype and artists's statement are due on April the 17th by 8:30am.
+**New deadline**: The final prototype and artists's statement are due on April the 17th by 8:30am. Hand it in via GitHub.
 
 ## Grading rubric
 
