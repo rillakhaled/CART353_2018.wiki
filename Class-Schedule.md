@@ -93,7 +93,9 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 * Studio time
 
 ### Session 13: 10th April
-* **Deadline: [[Final Prototype]] + presentation + artist's statement**
 * *No special topic*
 * *No technical topic*
 * Final prototype presentations
+
+### 17th April
+* **Deadline: [[Final Prototype]] + artist's statement**
