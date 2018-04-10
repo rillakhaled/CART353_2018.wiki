@@ -70,3 +70,7 @@ This should be a roughly 400 word artist's statement that briefly explains the u
 
 * Presentation: https://github.com/Kodrin/cart353/tree/master/FinalProject_IRO
 
+### Jen Powroznyk
+
+* Presentation: https://github.com/jenpowroznyk/CART353/tree/master/final_2
+
