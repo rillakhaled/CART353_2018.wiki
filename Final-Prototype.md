@@ -74,3 +74,6 @@ This should be a roughly 400 word artist's statement that briefly explains the u
 
 * Presentation: https://github.com/jenpowroznyk/CART353/tree/master/final_2
 
+### Simon-Albert Boudreault
+
+* [Repository](https://github.com/saboudreault/CART353/tree/master/p5/letterwritingprocess)
