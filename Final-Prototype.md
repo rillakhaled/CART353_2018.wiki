@@ -65,3 +65,8 @@ This should be a roughly 400 word artist's statement that briefly explains the u
 ### John Doe
 
 * Repository: https://github.com/rillakhaled/cart353_2018/tree/master/SampleProject/FinalPrototype
+
+### Codrin Tablan Negrei
+
+* Presentation: https://github.com/Kodrin/cart353/tree/master/FinalProject_IRO
+
