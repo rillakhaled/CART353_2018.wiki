@@ -77,3 +77,4 @@ This should be a roughly 400 word artist's statement that briefly explains the u
 ### Simon-Albert Boudreault
 
 * [Repository](https://github.com/saboudreault/CART353/tree/master/p5/letterwritingprocess)
+* [Artist Statement](https://github.com/saboudreault/CART353/wiki/Artist-Statement)
