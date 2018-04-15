@@ -83,3 +83,7 @@ This should be a roughly 400 word artist's statement that briefly explains the u
 ### Maedeh Sharifi
 
 * Repository: https://github.com/MaedehSharifi/CART353/tree/master/Final%20Prototype
+
+### Matteo Mannarino
+
+* [Repository](https://github.com/matteomannarino/CART353/tree/master/FinalPrototype)
