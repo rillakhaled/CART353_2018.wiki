@@ -99,3 +99,7 @@ This should be a roughly 400 word artist's statement that briefly explains the u
 ### Ana-Maria Arrese
 
 * [Repository](https://github.com/anamarrese/CART353/tree/master/Assignments/Final%20Prototype)
+
+### Christopher Cenci
+
+* [Repository] (https://github.com/Cencu/CART353/tree/master/finalProject)
