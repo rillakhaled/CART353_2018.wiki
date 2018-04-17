@@ -72,7 +72,8 @@ This should be a roughly 400 word artist's statement that briefly explains the u
 
 ### Jen Powroznyk
 
-* Repository: https://github.com/jenpowroznyk/CART353/tree/master/Final_Prototype
+* [Repository](https://github.com/jenpowroznyk/CART353/tree/master/Final_Prototype)
+* [Artist Statement](https://github.com/jenpowroznyk/CART353/wiki/Artists-Statement)
 
 ### Simon-Albert Boudreault
 
