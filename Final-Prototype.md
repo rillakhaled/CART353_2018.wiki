@@ -102,4 +102,4 @@ This should be a roughly 400 word artist's statement that briefly explains the u
 
 ### Christopher Cenci
 
-* [Repository] (https://github.com/Cencu/CART353/tree/master/finalProject)
+* [Repository](https://github.com/Cencu/CART353/tree/master/finalProject)
