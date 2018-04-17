@@ -68,7 +68,7 @@ This should be a roughly 400 word artist's statement that briefly explains the u
 
 ### Codrin Tablan Negrei
 
-* Presentation: https://github.com/Kodrin/cart353/tree/master/FinalProject_IRO
+* Repository: https://github.com/Kodrin/cart353/tree/master/FinalProject_IRO
 
 ### Jen Powroznyk
 
