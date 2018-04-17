@@ -124,3 +124,6 @@ This should be a roughly 400 word artist's statement that briefly explains the u
 
 ### Kyle Gapulan
 * [Repository](https://github.com/kgapula/cart353/tree/master/assignments/FinalProject)
+
+### Sebastian Beltran
+* [Repository](https://github.com/sfba96/CART_353/tree/master/Final_Prototype)
