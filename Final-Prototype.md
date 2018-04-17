@@ -72,7 +72,7 @@ This should be a roughly 400 word artist's statement that briefly explains the u
 
 ### Jen Powroznyk
 
-* Presentation: https://github.com/jenpowroznyk/CART353/tree/master/final_2
+* Repository: https://github.com/jenpowroznyk/CART353/tree/master/Final_Prototype
 
 ### Simon-Albert Boudreault
 
