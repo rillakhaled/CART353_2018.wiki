@@ -116,3 +116,9 @@ This should be a roughly 400 word artist's statement that briefly explains the u
 ### Celeste Pimm 
 
 * [Repository](https://github.com/CelAria/CART353/tree/master/final%20prototype)
+
+### Michelle Samson
+
+### Marie-Eve Cousineau
+* [Repository](https://github.com/evoucou/CART353/tree/master/Final)
+
