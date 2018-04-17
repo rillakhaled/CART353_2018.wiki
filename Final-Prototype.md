@@ -95,3 +95,7 @@ This should be a roughly 400 word artist's statement that briefly explains the u
 ### Cayla Leung
 
 * [Repository](https://github.com/c-yla/CART353/tree/master/Final/Final)
+
+### Ana-Maria Arrese
+
+* [Repository](https://github.com/anamarrese/CART353/tree/master/Assignments/Final%20Prototype)
