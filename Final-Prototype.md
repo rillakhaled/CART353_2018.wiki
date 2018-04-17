@@ -122,3 +122,5 @@ This should be a roughly 400 word artist's statement that briefly explains the u
 ### Marie-Eve Cousineau
 * [Repository](https://github.com/evoucou/CART353/tree/master/Final)
 
+### Kyle Gapulan
+* [Repository](https://github.com/kgapula/cart353/tree/master/assignments/FinalProject)
