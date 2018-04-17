@@ -107,3 +107,6 @@ This should be a roughly 400 word artist's statement that briefly explains the u
 ### Michelle Samson
 
 * [Repository](https://github.com/WonderPotato/CART353/tree/master/Final%20Prototype)
+### Matthew Salaciak
+
+*[Repository] (https://github.com/msalaciak/CART353/tree/master/Assignments/FinalPrototype)
