@@ -128,3 +128,6 @@ This should be a roughly 400 word artist's statement that briefly explains the u
 
 ### Cody Gaudet
 * [Repository](https://github.com/Cody1616/CART353/tree/master/Cody_Final_Prototype)
+
+### Loreanna Lastoria
+* [Repository](https://github.com/loreannalastoria/CART353/tree/master/Final%20Project)
