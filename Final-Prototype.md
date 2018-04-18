@@ -127,4 +127,4 @@ This should be a roughly 400 word artist's statement that briefly explains the u
 * [Repository](https://github.com/sfba96/CART_353/tree/master/Final_Prototype)
 
 ### Cody Gaudet
-* [Repository](https://github.com/Cody1616/CART353/tree/master/Stars_2D)
+* [Repository](https://github.com/Cody1616/CART353/tree/master/Cody_Final_Prototype)
