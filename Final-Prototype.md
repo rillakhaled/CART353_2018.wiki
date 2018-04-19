@@ -131,3 +131,6 @@ This should be a roughly 400 word artist's statement that briefly explains the u
 
 ### Loreanna Lastoria
 * [Repository](https://github.com/loreannalastoria/CART353/tree/master/Final%20Project)
+
+### Matthew Halpenny
+* [Repository](https://github.com/mhalpenny/CART353/tree/master/Assignments/poetry_dna/poetry_dna)
