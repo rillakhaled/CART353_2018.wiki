@@ -95,3 +95,6 @@ Repository: https://github.com/rillakhaled/CART353_2018/tree/master/SampleAssign
 
 ### Cody Gaudet
 [Repository](https://github.com/Cody1616/CART353/tree/master/Exercises/Exercise2)
+
+### Liane Decary-Chen
+[Repository](https://github.com/tech-witch/Cart353_Liane/tree/master/Assignments/Assignment_1)
