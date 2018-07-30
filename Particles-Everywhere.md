@@ -38,3 +38,8 @@ Repository: https://github.com/rillakhaled/cart353Hub/tree/master/SampleAssignme
 
 ### Kyle Gapulan
 * [Repository](https://github.com/kgapula/cart353/tree/master/assignments/ParticlesEverywhere)
+
+
+### Liane Decary-Chen
+* [Repository](https://github.com/tech-witch/WoahDude)
+* [Project](https://tech-witch.github.io/WoahDude/)
