@@ -134,3 +134,8 @@ This should be a roughly 400 word artist's statement that briefly explains the u
 
 ### Matthew Halpenny
 * [Repository](https://github.com/mhalpenny/CART353/tree/master/Assignments/poetry_dna/poetry_dna)
+
+### Matthew Halpenny
+* [Project](https://tech-witch.github.io/Spellcaster/)
+* [Repository](https://github.com/tech-witch/Spellcaster)
+
